@@ -331,7 +331,7 @@ title: How to OCR a Scanned PDF for Free
 description: Make a scanned PDF readable: run OCR for free on Windows, offline. English and Hebrew built in, more languages on demand. Step by step.
 topic: ocr
 date: 2026-10-18
-modified: 2026-11-01
+modified: 2026-11-30
 faq: What is OCR? || Optical character recognition turns pictures of text into real, searchable text.
 faq: Does Gold PDF OCR work offline? || English and Hebrew work fully offline. Other languages download a small model the first time.
 faq: Why is my OCR inaccurate? || Low resolution, skewed pages and handwriting reduce accuracy; use clear 300 dpi scans.
@@ -385,6 +385,42 @@ Recognition works best when the language matches the page. If a document mixes E
 - **Headers, footers and margins:** small print is easy to skip and easy to misread.
 
 Treat recognised text as a helpful draft that you verify, particularly for numbers, dates and legal wording. OCR does not guarantee accuracy, and Gold PDF does not promise it either; it gives you a text layer that you can correct.
+
+## When OCR skips a page or finds little text
+If some pages stay unsearchable after a run, the cause is usually one of these:
+
+| What you see | Likely reason | What to do |
+|---|---|---|
+| A message that every page already has text | The file has a text layer, so there is nothing to recognise | Press Ctrl+F and search. If the words are there, you can skip OCR |
+| One page was left out | That page already has some text, such as a typed page number or stamp, or it is rotated in the file | Check its rotation first. A page that holds both a scan and a little typed text is treated as having text |
+| A sideways page was not read | Gold PDF recognises pages only when their rotation is set to 0° | Turn the page back to 0°. If the scan itself then lies sideways, rescan it upright |
+| Only a few lines came back | Faint print, shadows or a coloured background | Rescan with more contrast, or type the missing lines |
+| The letters look like nonsense | The OCR language does not match the page | Change the language in Settings, reopen the original and run it again |
+
+Reopening the original matters in the last case. Once a page has a recognised text layer and you have saved it, the program sees a page with text and leaves it alone on the next run.
+
+## A second example: a stack of old receipts
+A freelancer scans twelve paper receipts into one PDF, one receipt per page, and wants to find them by shop name at tax time.
+
+1. They open the PDF and save a copy named "receipts-2026-searchable.pdf", so the plain scan stays as it was.
+2. They press **Ctrl+Shift+O** and wait for all twelve pages. A message reports how many lines were recognised and on how many pages.
+3. They press **Ctrl+F** and search for three shop names they can see on the pages. Two are found. The third is in a decorative logo that was not read.
+4. They go to that receipt, press **T** and type the shop name in small letters in the empty margin. Now it can be found as well.
+5. They compare each total with the picture. One "8" was read as "3", so they note the right amount from the image.
+6. They press **Ctrl+S**, close the file, open it again and repeat one search to be sure that the text was saved.
+
+The margin note in step 4 is visible on the page, so keep it short and clear of the receipt. Thermal paper fades, so it also helps to scan receipts soon after you get them.
+
+## Scan settings worth getting right
+A few choices at the scanner make more difference than anything you can do later:
+
+- **Resolution:** 300 dpi suits normal print. For very small print, 400 dpi can help. Going much higher mainly makes the file bigger.
+- **Colour mode:** greyscale is a good default. Pure black and white can break thin letters or fill them in.
+- **Straightness:** put the paper against the edge of the glass. Even a slight tilt can split a line in two.
+- **Both sides:** thin paper can show print from the back. A dark sheet behind the page reduces it.
+- **Page order:** check the order before recognition, so that you do not have to fix it afterwards.
+
+If you are working from paper that contains private details, remember that OCR makes those details easier to search and copy. Redact them before you share the file, following [how to redact a scanned PDF document](/articles/how-to-redact-a-scanned-pdf-document/). To change words on the recognised page, see [how to edit text in a scanned PDF](/articles/how-to-edit-text-in-a-scanned-pdf/).
 
 > **Common mistakes**
 > - Expecting perfect results from blurry photos.

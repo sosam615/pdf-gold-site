@@ -11,7 +11,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (60)
+## All guides (61)
+### How to Add an Image to a PDF
+https://pdf.gold/articles/how-to-add-an-image-to-a-pdf/
+Add a JPG or PNG image to a PDF for free, offline on Windows. Place a logo, photo or stamp, resize it without distortion, and check the saved copy.
+
 ### How to Highlight Text in a PDF for Free
 https://pdf.gold/articles/how-to-highlight-text-in-a-pdf-for-free/
 Highlight text in a PDF for free, offline on Windows. Drag a yellow highlight over any line, even on a scan, then undo, save a copy and check it.
