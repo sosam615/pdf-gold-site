@@ -140,7 +140,7 @@ Scans are where many free tools fall short. A scan is an image, so a word search
 A free desktop tool fits people who redact occasionally and care about privacy: a tenant sending bank statements, a small business sharing a contract, an HR team removing a salary before forwarding a letter. Because nothing is uploaded, it also suits files that should never touch a third-party server. Teams that redact thousands of pages a week, need audit logs, or must follow a specific court or agency workflow may need dedicated case software instead.
 
 ## Limits
-Rebuilt pages are images with a text layer, so file sizes can grow. It does not provide court-specific templates, redaction logs or batch automation, and it runs on Windows 10 and 11 only.
+Rebuilt pages are images with a text layer, so file sizes can grow. It does not provide court-specific templates, redaction logs or batch automation, and it has no iPhone version yet.
 
 > **Common mistakes**
 > - Picking a tool because it has a "redact" button without testing.

@@ -54,7 +54,7 @@ OCR is a best-effort reading of pixels, not a guarantee. It is most likely to sl
 Avoiding an upload removes the largest risk, but it is not the only one. Once the text is recognised it can be copied and searched, so a confidential file becomes easier to search by anyone who opens it. If you need to share a document, remove or hide the private parts first with a real redaction tool, not a black box, and consider adding a password. See [how to password protect a PDF for free](/articles/how-to-password-protect-a-pdf-for-free/) for the encryption step. Keep the working copy in a folder only you can open, and delete temporary exports you no longer need.
 
 ## What Gold PDF does and does not do here
-Gold PDF is a free Windows editor that works offline, needs no account and does not upload your document during recognition. It bundles English and Hebrew, and it adds an invisible text layer so the page keeps its look while becoming searchable. It does not read handwriting reliably, it cannot fix a badly distorted photo, and it is available for Windows only, so check the result on any page where accuracy matters.
+Gold PDF is a free Windows editor that works offline, needs no account and does not upload your document during recognition. It bundles English and Hebrew, and it adds an invisible text layer so the page keeps its look while becoming searchable. It does not read handwriting reliably, it cannot fix a badly distorted photo, so check the result on any page where accuracy matters.
 
 > **Common mistakes**
 > - Using an online tool "just once" for a confidential page.
@@ -63,7 +63,7 @@ Gold PDF is a free Windows editor that works offline, needs no account and does 
 See [how to OCR a scanned PDF for free](/articles/how-to-ocr-a-scanned-pdf-for-free/) and [is an online PDF editor safe for confidential documents](/articles/is-online-pdf-editor-safe-for-confidential-documents/).
 =====
 title: How to Fill Out a PDF Form for Free
-description: Fill out a PDF form for free on Windows: text boxes, check boxes and drop-downs, then sign and save. Offline, no account, no printing.
+description: Fill out a PDF form for free on Windows: text boxes, check boxes and drop-downs, then sign and save. Offline, no account, no need to print.
 topic: forms
 date: 2026-10-18
 modified: 2026-11-18
@@ -381,6 +381,6 @@ Send the file and the password by different channels. For sensitive data also cl
 > - Using a password to hide details the recipient should never see, instead of redacting them.
 > - Keeping old unprotected copies in a shared or synced folder.
 
-Gold PDF is free, runs on Windows only and encrypts protected files with AES-256. It does not recover forgotten passwords, so keep yours somewhere safe.
+Gold PDF is free, runs on Windows, macOS, Linux and Android, and encrypts protected files with AES-256. It does not recover forgotten passwords, so keep yours somewhere safe.
 
 Overview: [Password protect a PDF](/password-protect-pdf/).

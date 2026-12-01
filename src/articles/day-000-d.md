@@ -6,7 +6,7 @@ date: 2026-10-18
 modified: 2026-11-08
 faq: What is the best free alternative to A? || It depends on your tasks. For text editing, true redaction, OCR, forms and passwords on Windows, Gold PDF is free and offline; check your own must-have features.
 faq: How much does A Pro cost? || Published list prices were about $19.99 a month on an annual plan in October 2026, but they vary by country and plan; verify on A's site.
-faq: What can Gold PDF not do? || It has no Mac version, no prepress or accessibility-tagging tools and no cloud signing service.
+faq: What can Gold PDF not do? || It has no iPhone version yet, no prepress or accessibility-tagging tools and no cloud signing service.
 ---
 The best free A alternative depends on what you do, but for editing text, redacting, OCR, forms, signatures and passwords on Windows, **Gold PDF** is free, works offline and needs no account. A Pro was listed at around $19.99 a month on an annual plan in October 2026; check A for current prices.
 
@@ -27,7 +27,7 @@ The best free A alternative depends on what you do, but for editing text, redact
 - Optional AI with your own key.
 
 ## Where it does not fit
-Windows 10 and 11 only, no Mac, no browser version, and no prepress or accessibility-tagging suite. There is no cloud signing service for collecting signatures from other people. If you need those, keep a suite for those jobs.
+No iPhone version yet, no browser version of the editor, and no prepress or accessibility-tagging suite. There is no cloud signing service for collecting signatures from other people. If you need those, keep a suite for those jobs.
 
 ## Match the tool to your everyday tasks
 Most people who look for an A alternative use a small part of a full suite. Write down the five things you actually did with PDFs last month, then check each one against the alternative you are considering. The table below shows how common tasks map to Gold PDF.
@@ -186,7 +186,7 @@ If anything fails, you have lost five minutes instead of a deadline. Redaction d
 ## What Gold PDF gives you free
 Edit text, redaction, OCR, forms, signatures, AES-256 passwords, page tools, tabs, search and Gold AI with your own key. See [best free A alternative for Windows](/articles/best-free-a-alternative-for-windows/) and the page [Free PDF editor for Windows](/free-pdf-editor-windows/).
 
-Gold PDF is a Windows-only desktop program that works offline, so your files are not uploaded anywhere, and there is no account to create. Gold AI is optional and uses your own key, so any AI usage is billed by your provider, not by Gold PDF. It does not run on Mac or Linux, and it does not edit text in rotated pages until you rotate them back. Plain Whiteout only covers content; use Redact when the words must be gone.
+Gold PDF is an installed program that works offline, so your files are not uploaded anywhere, and there is no account to create. Gold AI is optional and uses your own key, so any AI usage is billed by your provider, not by Gold PDF. It does not edit text in rotated pages until you rotate them back. Plain Whiteout only covers content; use Redact when the words must be gone.
 
 > **Common mistakes**
 > - Trusting a "free" label without testing a save.
@@ -248,7 +248,7 @@ An offline editor is the sensible default whenever the document is something you
 A worked example: an accountant receives a client's year-end statement as a PDF containing account numbers and addresses. She needs to correct a misspelled company name, cover the account numbers before forwarding a copy to a colleague, and send it protected with a password. On Windows 11 she double-clicks the file, presses **E** to fix the name, presses **R** over the account numbers, and uses Save as with a password. The whole job takes a few minutes, nothing leaves the PC until she chooses to attach the finished copy to an email, and she can run the job on a flight with no wifi. For the redaction step see [how to redact bank account numbers in a PDF](/articles/how-to-redact-bank-account-numbers-in-a-pdf/).
 
 ## What an offline editor does not do
-Be realistic about limits. Gold PDF is for Windows only, so it will not help on a Mac or a phone. It does not offer cloud storage or shared online review, and it does not do prepress, accessibility tagging or cloud signing. Plain Whiteout covers content without removing it, so use Redact for anything sensitive. If your job needs real-time collaboration between several people in a browser, an offline tool is the wrong shape for it, and you should decide knowingly which trade-off matters more.
+Be realistic about limits. Gold PDF has no iPhone version yet. It does not offer cloud storage or shared online review, and it does not do prepress, accessibility tagging or cloud signing. Plain Whiteout covers content without removing it, so use Redact for anything sensitive. If your job needs real-time collaboration between several people in a browser, an offline tool is the wrong shape for it, and you should decide knowingly which trade-off matters more.
 
 ## Keeping the whole workflow offline
 The editor is only one link in the chain. Save your finished copy to a local folder or an encrypted drive rather than a synced folder if the file is highly sensitive. Share it by a method you control, and protect it with a password first. The steps are in [how to password protect a PDF for free](/articles/how-to-password-protect-a-pdf-for-free/).
@@ -310,7 +310,7 @@ Use a copy of a real document with no secrets in it, and keep notes. The test is
 
 **Privacy.** Gold PDF does its work on your computer, and nothing is uploaded unless you choose to use the optional Gold AI with your own key. If your files contain medical, legal or financial details, an offline tool removes a whole category of questions about where a document went. Cloud features in other products can be useful, but they do mean your file travels. Read what each product sends before you use it on confidential material. Our guide to [whether an online PDF editor is safe for confidential documents](/articles/is-online-pdf-editor-safe-for-confidential-documents/) explains what to look for.
 
-**Platforms.** Gold PDF runs on Windows 10 and 11 only. If you work across Mac, phone and browser, or your colleagues do, a cross-platform product removes friction that no feature list shows. This is the clearest reason for many people to choose a paid tool, and it is a fair one.
+**Platforms.** Gold PDF runs on Windows, macOS, Linux and Android. If you work across Mac, phone and browser, or your colleagues do, a cross-platform product removes friction that no feature list shows. This is the clearest reason for many people to choose a paid tool, and it is a fair one.
 
 **Specialist work.** Accessibility tagging, prepress checks and cloud signing workflows are professional features that Gold PDF does not offer. If a client or a regulation requires them, use a tool that has them.
 

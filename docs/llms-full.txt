@@ -1,10 +1,12 @@
 # Gold PDF
 
-> Gold PDF (pdf.gold) is a free PDF editor for Windows 10 and 11. It edits the text already inside a PDF, redacts for real (the original content is removed from the file, not just covered), recognises text on scanned pages (OCR), fills forms, saves signatures, adds AES-256 passwords, merges, reorders and extracts pages, and has an optional AI assistant that uses the user's own API key. The interface comes in 30 languages and everything runs offline on the user's computer.
+> Gold PDF (pdf.gold) is a free PDF editor for Windows 10 and 11, also available for macOS, Linux and Android. It edits the text already inside a PDF, redacts for real (the original content is removed from the file, not just covered), recognises text on scanned pages (OCR), fills forms, saves signatures, adds AES-256 passwords, merges, reorders, splits and extracts pages, prints, scans to PDF, adds highlights, shapes, sticky notes, stamps, watermarks and page numbers, and has an optional AI assistant that uses the user's own API key. The interface comes in 30 languages and everything runs offline on the user's computer.
 
 ## Facts
 - Price: free, no account, no watermark, no trial period.
-- Platform: Windows 10 and 11, 64-bit (no Mac or mobile version yet). Installer about 118 MB.
+- Current version: 1.1.0. Platforms: Windows 10 and 11 64-bit (installer about 118 MB, Lite about 93 MB), macOS (Apple Silicon and Intel), Linux (AppImage, deb) and Android (APK). No iPhone download yet.
+- Scanning: USB and network scanners on Windows (WIA) and Linux (SANE); camera scanning on laptops and phones; on macOS use the camera or import images. On Android the system document scanner finds page edges.
+- Also: printing, selectable text, clickable links, bookmarks, crop, document properties, export to images or text, reduce file size.
 - Privacy: files never leave the computer. The optional AI feature sends only the open document's text lines and the user's instruction to the provider the user chooses, only when they press Run.
 - Languages: 30 interface languages. New text can be typed in Latin, Greek, Cyrillic, Hebrew, Arabic, Chinese, Japanese, Korean, Hindi and Thai.
 - OCR: English and Hebrew work offline; other languages download once on first use.
@@ -210,7 +212,7 @@ Edit the words already inside a PDF for free on Windows: click a line, retype it
 
 ### How to Fill Out a PDF Form for Free
 https://pdf.gold/articles/how-to-fill-out-a-pdf-form-for-free/
-Fill out a PDF form for free on Windows: text boxes, check boxes and drop-downs, then sign and save. Offline, no account, no printing.
+Fill out a PDF form for free on Windows: text boxes, check boxes and drop-downs, then sign and save. Offline, no account, no need to print.
 
 ### How to Make a Scanned PDF Searchable
 https://pdf.gold/articles/how-to-make-a-scanned-pdf-searchable/

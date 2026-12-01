@@ -303,7 +303,7 @@ You can edit a PDF without A by using another editor. Gold PDF is a free Windows
 Check these before you commit: Does it edit existing text or only add text? Does it add a watermark? Does it upload your files? Is the redaction real? Is it priced per month? For a comparison, see [best free A alternative for Windows](/articles/best-free-a-alternative-for-windows/).
 
 ## Honest limits of Gold PDF
-It is for Windows 10 and 11 only, has no Mac version, and is not a prepress or accessibility-tagging suite.
+It runs on Windows, macOS, Linux and Android (there is no iPhone version yet), and is not a prepress or accessibility-tagging suite.
 
 ## Three common jobs, step by step
 Most people who go looking for an alternative have one specific job in mind. Here is how the three most common ones work in Gold PDF.
@@ -350,10 +350,10 @@ Many people only need to tidy up pages. In Gold PDF you can drag thumbnails into
 | Does it upload your document? | Matters for contracts, IDs and medical papers. |
 | Is the redaction real? | Search and copy across the bar in the saved copy. |
 | Does it need an account? | Some require sign-up even for basic saving. |
-| Which systems does it run on? | Gold PDF is Windows only, so Mac and Linux users need another route. |
+| Which systems does it run on? | Gold PDF runs on Windows, macOS, Linux and Android, with no iPhone version yet. |
 
 ## Offline versus online editors
-A browser-based editor is quick for a one-off, but your file travels to a server you do not control. An installed editor such as Gold PDF opens the file from your disk and saves it back there, with no connection needed, which is the safer pattern for anything confidential. The tradeoff is that you must install it, and it is available for Windows only. Whichever route you pick, keep the original, work on a copy and open the saved result once before you send it. More on the privacy side in [is an online PDF editor safe for confidential documents](/articles/is-online-pdf-editor-safe-for-confidential-documents/).
+A browser-based editor is quick for a one-off, but your file travels to a server you do not control. An installed editor such as Gold PDF opens the file from your disk and saves it back there, with no connection needed, which is the safer pattern for anything confidential. The tradeoff is that you must install it. Whichever route you pick, keep the original, work on a copy and open the saved result once before you send it. More on the privacy side in [is an online PDF editor safe for confidential documents](/articles/is-online-pdf-editor-safe-for-confidential-documents/).
 
 > **Common mistakes**
 > - Picking an online editor for confidential files.
