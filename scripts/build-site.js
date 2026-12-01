@@ -33,6 +33,9 @@ const hl = l => HREF[l] || l;
 const dl = CFG.downloadUrl;
 const lite = CFG.liteUrl;
 const REL = dl.replace(/\/[^/]+$/, '');
+const VER = CFG.version;
+const NEWS = JSON.parse(fs.readFileSync(path.join(SRC, 'whatsnew.json'), 'utf8'));
+const platformLinks = () => `<a href="${REL}/GoldPDF-${VER}-mac-arm64.dmg" download>macOS (Apple Silicon)</a> &middot; <a href="${REL}/GoldPDF-${VER}-mac-x64.dmg" download>macOS (Intel)</a> &middot; <a href="${REL}/GoldPDF-${VER}-linux-x86_64.AppImage" download>Linux AppImage</a> &middot; <a href="${REL}/GoldPDF-${VER}-linux-amd64.deb" download>Linux .deb</a> &middot; <a href="${REL}/GoldPDF-android-release.apk" download>Android APK</a>`;
 
 /* ---------- tiny markdown ---------- */
 const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>').replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, t, u) => `<a href="${u}">${t}</a>`);
@@ -157,13 +160,13 @@ function toolsHub() {
 /* localized home page (native copy per language) */
 function localHome(l, D, all) {
   const url = homeUrl(l);
-  const ld = [{ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Gold PDF', url, applicationCategory: 'BusinessApplication', operatingSystem: 'Windows 10, Windows 11', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, inLanguage: hl(l), description: D.d, downloadUrl: SITE + dl, featureList: D.f.map(x => x[0]) }, { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: hl(l), mainEntity: D.q.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
+  const ld = [{ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Gold PDF', url, applicationCategory: 'BusinessApplication', operatingSystem: 'Windows 10, Windows 11, macOS, Linux, Android', softwareVersion: VER, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, inLanguage: hl(l), description: D.d, downloadUrl: dl, featureList: D.f.map(x => x[0]) }, { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: hl(l), mainEntity: D.q.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
   return head({ lang: l, title: D.t, desc: D.d, canonical: url, extra: alternates() + ld.map(ldScript).join('') }) +
     nav(l, `<a href="#features">${esc(D.nav[0])}</a><a href="/articles/">${esc(D.nav[1])}</a><a href="#faq">${esc(D.nav[2])}</a>`) +
     `<main><section class="hero hero-a"><video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="/assets/hero-a.jpg"><source src="/assets/hero-a.mp4" type="video/mp4"></video><div class="hero-shade"></div><div class="hero-inner"><p class="kicker"><span class="gem"></span>${esc(D.k)}</p><h1>${esc(D.h1a)}<br><em>${esc(D.h1b)}</em></h1><p class="lede">${esc(D.lede)}</p><div class="cta"><a class="btn btn-gold btn-lg" href="${dl}">${esc(D.c1)}</a><a class="btn btn-ghost btn-lg" href="#features">${esc(D.c2)}</a></div><ul class="badges">${D.b.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></section>` +
     `<section class="section features" id="features"><div class="wrap"><header class="head"><h2>${esc(D.fh)}</h2></header><div class="grid">${D.f.map(([t, d], i) => `<article class="card${i === 0 ? ' big' : ''}"><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join('')}</div><p class="shotwrap"><img class="shotimg" src="/assets/app-edit.png" alt="Gold PDF" width="1440" height="900" loading="lazy"></p></div></section>` +
     `<section class="section faq" id="faq"><div class="wrap narrow"><header class="head center"><h2>${esc(D.faqh)}</h2></header><div class="faq-list">${D.q.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>` +
-    `<section class="section download"><div class="wrap"><div class="dl"><img class="dl-logo" src="/assets/logo.svg" alt="" width="96" height="96"><h2>${esc(D.dlh)}</h2><a class="btn btn-gold btn-xl" href="${dl}">${esc(D.c1)}</a><p class="muted">Windows 10 / 11 · 119 MB · $0 · <a href="${lite}" download>Lite · 93 MB</a></p></div></div></section></main>` + footer(l) + '<script src="/js/main.js" defer></script></body></html>';
+    `<section class="section download"><div class="wrap"><div class="dl"><img class="dl-logo" src="/assets/logo.svg" alt="" width="96" height="96"><h2>${esc(D.dlh)}</h2><a class="btn btn-gold btn-xl" href="${dl}">${esc(D.c1)}</a><p class="muted">Windows 10 / 11 · 118 MB · $0 · <a href="${lite}" download>Lite · 93 MB</a></p><p class="muted">Gold PDF ${VER}: ${NEWS[l].map(esc).join(' · ')}</p><p class="muted" dir="ltr">${platformLinks()}</p></div></div></section></main>` + footer(l) + '<script src="/js/main.js" defer></script></body></html>';
 }
 
 /* ---------- build ---------- */
@@ -195,8 +198,8 @@ function build() {
     .replace('<a href="#faq">FAQ</a>', '<a href="/tools/">Free tools</a><a href="/articles/">Guides</a><a href="#faq">FAQ</a>')
     .replace('</head>', GA + alternates() +'<link rel="stylesheet" href="css/articles.css"></head>')
     .replace('<p class="copy">', `<div class="wrap langlist">${LANGS.map(x => `<a href="${homeUrl(x).replace(SITE, '')}" hreflang="${hl(x)}" lang="${hl(x)}">${esc(NAMES[x])}</a>`).join(' · ')}</div><p class="copy">`)
-    .replace(/href="downloads\/GoldPDF-Setup-1\.0\.0\.exe"/g, `href="${dl}"`)
-    .replace('<dd id="dlSize">118 MB</dd>', `<dd id="dlSize">119 MB &middot; <a href="${lite}" download>Lite version, 93 MB (OCR downloads on first use)</a><br>Other platforms: <a href="${REL}/GoldPDF-1.0.0-mac-arm64.dmg" download>macOS</a> &middot; <a href="${REL}/GoldPDF-1.0.0-linux-x86_64.AppImage" download>Linux AppImage</a> &middot; <a href="${REL}/GoldPDF-1.0.0-linux-amd64.deb" download>Linux .deb</a> &middot; <a href="${REL}/GoldPDF-android-release.apk" download>Android APK</a></dd>`);
+    .replace(/href="downloads\/GoldPDF-Setup-[\d.]+\.exe"/g, `href="${dl}"`)
+    .replace('<dd id="dlSize">118 MB</dd>', `<dd id="dlSize">118 MB &middot; <a href="${lite}" download>Lite version, 93 MB (OCR downloads on first use)</a><br>Other platforms: ${platformLinks()}</dd>`);
   write('index.html', home);
 
   LANGS.slice(1).forEach(l => write(`${l}/index.html`, localHome(l, data[l], all)));
@@ -226,6 +229,7 @@ function build() {
   write('llms-full.txt', facts + `\n## All guides (${all.length})\n${all.map(a => `### ${a.title}\n${SITE}/articles/${a.slug}/\n${a.description}\n`).join('\n')}`);
   write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Gold PDF guides</title><link>${SITE}/articles/</link><description>PDF how-tos and comparisons</description>${all.slice(0, 30).map(a => `<item><title>${esc(a.title)}</title><link>${SITE}/articles/${a.slug}/</link><guid>${SITE}/articles/${a.slug}/</guid><pubDate>${new Date(a.date).toUTCString()}</pubDate><description>${esc(a.description)}</description></item>`).join('')}</channel></rss>`);
   write('_headers', '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/css/*\n  Cache-Control: public, max-age=86400\n/js/*\n  Cache-Control: public, max-age=86400\n');
+  write('version.json', JSON.stringify({ version: VER, url: SITE + '/#download' }) + '\n'); // read by the app's "Check for updates"
   write('CNAME', 'pdf.gold\n');
   const ik = path.join(ROOT, 'indexnow.key');
   if (fs.existsSync(ik)) { const k = fs.readFileSync(ik, 'utf8').trim(); write(k + '.txt', k); }

@@ -1,0 +1,302 @@
+{
+ "en": [
+  "Scan",
+  "Print",
+  "Sticky note",
+  "Stamp",
+  "Watermark",
+  "Page numbers",
+  "Split PDF",
+  "Reduce file size"
+ ],
+ "he": [
+  "סריקה",
+  "הדפסה",
+  "פתקית",
+  "חותמת",
+  "סימן מים",
+  "מספרי עמודים",
+  "פיצול PDF",
+  "הקטנת קובץ"
+ ],
+ "ar": [
+  "مسح ضوئي",
+  "طباعة",
+  "ملاحظة لاصقة",
+  "ختم",
+  "علامة مائية",
+  "أرقام الصفحات",
+  "تقسيم PDF",
+  "تصغير حجم الملف"
+ ],
+ "es": [
+  "Escanear",
+  "Imprimir",
+  "Nota adhesiva",
+  "Sello",
+  "Marca de agua",
+  "Números de página",
+  "Dividir PDF",
+  "Reducir tamaño"
+ ],
+ "fr": [
+  "Numériser",
+  "Imprimer",
+  "Note adhésive",
+  "Tampon",
+  "Filigrane",
+  "Numéros de page",
+  "Diviser le PDF",
+  "Réduire la taille"
+ ],
+ "de": [
+  "Scannen",
+  "Drucken",
+  "Haftnotiz",
+  "Stempel",
+  "Wasserzeichen",
+  "Seitenzahlen",
+  "PDF teilen",
+  "Dateigröße verringern"
+ ],
+ "it": [
+  "Scansiona",
+  "Stampa",
+  "Nota adesiva",
+  "Timbro",
+  "Filigrana",
+  "Numeri di pagina",
+  "Dividi PDF",
+  "Riduci dimensioni"
+ ],
+ "pt": [
+  "Digitalizar",
+  "Imprimir",
+  "Nota adesiva",
+  "Carimbo",
+  "Marca d’água",
+  "Números de página",
+  "Dividir PDF",
+  "Reduzir tamanho"
+ ],
+ "ru": [
+  "Сканировать",
+  "Печать",
+  "Заметка",
+  "Штамп",
+  "Водяной знак",
+  "Номера страниц",
+  "Разделить PDF",
+  "Уменьшить размер"
+ ],
+ "uk": [
+  "Сканувати",
+  "Друк",
+  "Нотатка",
+  "Штамп",
+  "Водяний знак",
+  "Номери сторінок",
+  "Розділити PDF",
+  "Зменшити розмір"
+ ],
+ "pl": [
+  "Skanuj",
+  "Drukuj",
+  "Notatka",
+  "Pieczątka",
+  "Znak wodny",
+  "Numery stron",
+  "Podziel PDF",
+  "Zmniejsz rozmiar"
+ ],
+ "nl": [
+  "Scannen",
+  "Afdrukken",
+  "Notitie",
+  "Stempel",
+  "Watermerk",
+  "Paginanummers",
+  "PDF splitsen",
+  "Bestand verkleinen"
+ ],
+ "sv": [
+  "Skanna",
+  "Skriv ut",
+  "Anteckning",
+  "Stämpel",
+  "Vattenstämpel",
+  "Sidnummer",
+  "Dela PDF",
+  "Minska filstorlek"
+ ],
+ "nb": [
+  "Skann",
+  "Skriv ut",
+  "Notat",
+  "Stempel",
+  "Vannmerke",
+  "Sidetall",
+  "Del PDF",
+  "Reduser filstørrelse"
+ ],
+ "da": [
+  "Scan",
+  "Udskriv",
+  "Note",
+  "Stempel",
+  "Vandmærke",
+  "Sidetal",
+  "Opdel PDF",
+  "Reducer filstørrelse"
+ ],
+ "fi": [
+  "Skannaa",
+  "Tulosta",
+  "Muistilappu",
+  "Leima",
+  "Vesileima",
+  "Sivunumerot",
+  "Jaa PDF",
+  "Pienennä tiedostoa"
+ ],
+ "tr": [
+  "Tara",
+  "Yazdır",
+  "Yapışkan not",
+  "Damga",
+  "Filigran",
+  "Sayfa numaraları",
+  "PDF böl",
+  "Dosya boyutunu küçült"
+ ],
+ "el": [
+  "Σάρωση",
+  "Εκτύπωση",
+  "Αυτοκόλλητη σημείωση",
+  "Σφραγίδα",
+  "Υδατογράφημα",
+  "Αριθμοί σελίδων",
+  "Διαίρεση PDF",
+  "Μείωση μεγέθους"
+ ],
+ "cs": [
+  "Skenovat",
+  "Tisk",
+  "Poznámka",
+  "Razítko",
+  "Vodoznak",
+  "Čísla stránek",
+  "Rozdělit PDF",
+  "Zmenšit soubor"
+ ],
+ "ro": [
+  "Scanează",
+  "Imprimare",
+  "Notă adezivă",
+  "Ștampilă",
+  "Filigran",
+  "Numere de pagină",
+  "Împarte PDF",
+  "Micșorează fișierul"
+ ],
+ "hu": [
+  "Szkennelés",
+  "Nyomtatás",
+  "Jegyzet",
+  "Bélyegző",
+  "Vízjel",
+  "Oldalszámok",
+  "PDF felosztása",
+  "Fájlméret csökkentése"
+ ],
+ "bg": [
+  "Сканиране",
+  "Печат",
+  "Бележка",
+  "Печат-щемпел",
+  "Воден знак",
+  "Номера на страници",
+  "Разделяне на PDF",
+  "Намаляване на размера"
+ ],
+ "id": [
+  "Pindai",
+  "Cetak",
+  "Catatan tempel",
+  "Stempel",
+  "Tanda air",
+  "Nomor halaman",
+  "Pisahkan PDF",
+  "Perkecil ukuran file"
+ ],
+ "ms": [
+  "Imbas",
+  "Cetak",
+  "Nota lekat",
+  "Cop",
+  "Tera air",
+  "Nombor halaman",
+  "Pisahkan PDF",
+  "Kecilkan saiz fail"
+ ],
+ "vi": [
+  "Quét",
+  "In",
+  "Ghi chú dán",
+  "Con dấu",
+  "Hình mờ",
+  "Số trang",
+  "Tách PDF",
+  "Giảm dung lượng"
+ ],
+ "th": [
+  "สแกน",
+  "พิมพ์",
+  "กระดาษโน้ต",
+  "ตราประทับ",
+  "ลายน้ำ",
+  "เลขหน้า",
+  "แยก PDF",
+  "ลดขนาดไฟล์"
+ ],
+ "hi": [
+  "स्कैन करें",
+  "प्रिंट करें",
+  "स्टिकी नोट",
+  "मुहर",
+  "वॉटरमार्क",
+  "पृष्ठ संख्या",
+  "PDF विभाजित करें",
+  "फ़ाइल आकार घटाएँ"
+ ],
+ "ja": [
+  "スキャン",
+  "印刷",
+  "付箋",
+  "スタンプ",
+  "透かし",
+  "ページ番号",
+  "PDFを分割",
+  "ファイルサイズを縮小"
+ ],
+ "ko": [
+  "스캔",
+  "인쇄",
+  "스티커 메모",
+  "스탬프",
+  "워터마크",
+  "페이지 번호",
+  "PDF 분할",
+  "파일 크기 줄이기"
+ ],
+ "zh": [
+  "扫描",
+  "打印",
+  "便签",
+  "图章",
+  "水印",
+  "页码",
+  "拆分 PDF",
+  "压缩文件大小"
+ ]
+}

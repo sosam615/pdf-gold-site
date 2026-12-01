@@ -41,7 +41,7 @@ module.exports = [
     h1: 'How to fill out a PDF form for free',
     answer: 'Open the form in **Gold PDF**. Fillable fields are highlighted automatically — click and type. Add a saved signature, then press Ctrl+S.',
     steps: [['Open the form.', 'Fields appear as soft blue boxes.'], ['Fill it in.', 'Type, tick boxes and choose from drop-downs; Hebrew and other scripts work.'], ['Sign and save.', 'Place a saved signature and save; the values are stored as real form data.']],
-    why: ['**No printing** — fill and sign on screen.', '**Signature library** — draw once, reuse forever.', '**Free and offline.**'],
+    why: ['**No paper needed** — fill and sign on screen.', '**Signature library** — draw once, reuse forever.', '**Free and offline.**'],
     faq: [['Can I fill a form that is not fillable?', 'Yes. Use the Text tool to type anywhere on the page.'], ['Will the data be editable later?', 'Yes, saved fields stay live unless the page was rebuilt by a redaction.']],
     related: ['/password-protect-pdf/', '/edit-pdf-text/', '/articles/how-to-fill-out-a-pdf-form-for-free/']
   },
@@ -63,8 +63,8 @@ module.exports = [
     h1: 'A free A alternative for Windows',
     answer: '**Gold PDF** covers what most people use A Pro for — editing text, redaction, OCR, forms, signatures, passwords and page tools — and it is free, offline and needs no account. A Pro costs about $19.99 a month on an annual plan (list price, October 2026; check A).',
     steps: [['Install.', 'Run the installer — no admin rights needed.'], ['Open your PDFs.', 'Double-click any PDF.'], ['Work.', 'Use the same tasks: edit, redact, OCR, sign, protect.']],
-    why: ['**$0** instead of a yearly subscription.', '**Private** — files stay on your PC.', '**30 interface languages**, right-to-left layouts included.', '**Honest limits** — Windows only, no Mac yet, installer unsigned.'],
-    faq: [['What does Gold PDF not do?', 'It is not a prepress or accessibility-tagging suite, has no Mac version and no cloud signing service.'], ['Where do the prices come from?', 'Published list prices; they vary by country and plan, so verify on each vendor site.']],
+    why: ['**$0** instead of a yearly subscription.', '**Private** — files stay on your PC.', '**30 interface languages**, right-to-left layouts included.', '**Honest limits** — no iPhone version yet, no cloud signing.'],
+    faq: [['What does Gold PDF not do?', 'It is not a prepress or accessibility-tagging suite, has no iPhone version and no cloud signing service.'], ['Where do the prices come from?', 'Published list prices; they vary by country and plan, so verify on each vendor site.']],
     related: ['/free-pdf-editor-windows/', '/edit-pdf-text/', '/articles/best-free-a-alternative-for-windows/']
   },
   {
