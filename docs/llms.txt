@@ -27,6 +27,7 @@
 - [Unlock PDF](https://pdf.gold/tools/unlock-pdf/): Remove the open-password from your own PDF so it opens without asking. Free, private, runs in your browser.
 
 ## Guides
+- [How to Draw on a PDF With a Pen](https://pdf.gold/articles/how-to-draw-on-a-pdf-with-a-pen/): Draw on a PDF with a pen tool for free, offline on Windows. Circle a figure, add an arrow, change the colour, undo a stroke and save a clean copy.
 - [How to Add an Image to a PDF](https://pdf.gold/articles/how-to-add-an-image-to-a-pdf/): Add a JPG or PNG image to a PDF for free, offline on Windows. Place a logo, photo or stamp, resize it without distortion, and check the saved copy.
 - [How to Highlight Text in a PDF for Free](https://pdf.gold/articles/how-to-highlight-text-in-a-pdf-for-free/): Highlight text in a PDF for free, offline on Windows. Drag a yellow highlight over any line, even on a scan, then undo, save a copy and check it.
 - [How to Insert a Blank Page in a PDF](https://pdf.gold/articles/how-to-insert-a-blank-page-in-a-pdf/): Insert a blank page anywhere in a PDF, free and offline on Windows. Steps for the start, middle and end, page size tips and checks before you share.
@@ -66,7 +67,6 @@
 - [Best Free A Alternative for Windows](https://pdf.gold/articles/best-free-a-alternative-for-windows/): Looking for a free A alternative on Windows? What to compare — editing, redaction, OCR, price, privacy — and where Gold PDF fits.
 - [Best Free PDF Editor With OCR](https://pdf.gold/articles/best-free-pdf-editor-with-ocr/): Which free PDF editors include OCR? What to check — offline, languages, accuracy, editing after OCR — and how Gold PDF handles scans.
 - [Best Free PDF Editor Without Watermark](https://pdf.gold/articles/best-free-pdf-editor-without-watermark/): Many free PDF editors stamp a watermark on your file. How to find one that does not, and what Gold PDF includes for free on Windows.
-- [Best Free PDF Redaction Tool for Windows](https://pdf.gold/articles/best-free-pdf-redaction-tool-for-windows/): What makes a good free PDF redaction tool: real content removal, metadata cleaning, OCR and offline use — and how Gold PDF measures up.
 
 ## Localized home pages
 - [English](https://pdf.gold/)

@@ -183,7 +183,7 @@ title: How to Change a Price in a PDF
 description: Change a price, number or total in a PDF without breaking the layout. Step-by-step for free on Windows, plus a note on honest use.
 topic: editing
 date: 2026-10-18
-modified: 2026-10-28
+modified: 2026-12-01
 faq: How do I change a number in a PDF? || Use Edit text: click the line containing the number and retype it.
 faq: Can I change a price in a scanned invoice? || Yes, run Recognize text first and then edit the recognised line.
 faq: Is it okay to edit a PDF invoice? || Only edit documents you own or are authorised to change, and keep the original. Altering documents to deceive is illegal in many places.
@@ -229,6 +229,39 @@ Some documents carry the same amount in different shapes. A quote might say "$12
 
 ## A short example
 A designer sent a client a quote for $4,800 and then agreed to add a second round of revisions for $400. Instead of rebuilding the quote in a word processor, they open the PDF in Gold PDF and save a copy named "Quote v2.pdf". They press **E**, click the "Revisions" line and retype it as "Revisions (2 rounds): $1,200.00". Ctrl+F for "4,800" finds the subtotal and the total in the summary box, and a search for "1,200" finds the 25% deposit line, which needs to become $1,300. The subtotal and total become "$5,200.00". After saving, they reopen the file, add the line items on a calculator, and the numbers match.
+
+## What happens to the old price in the file
+Changing what you see and removing what was there are two different things. With secure saving switched on, which is the default in Gold PDF, every page that contains an edited line is rebuilt when you save, so the old amount is removed rather than hidden. The rest of the text on that page stays searchable.
+
+If secure saving has been turned off in Settings, the edited line is only covered, and the old price may still be found by search or copy and paste. The same applies if you use plain Whiteout and type a new number on top. A client who copies that line into an email could see the earlier figure, which is awkward in a negotiation. The safe order is simple: use **Edit text** (**E**), leave secure saving on, and test the saved file as described below.
+
+Remember that a PDF can repeat the price outside the visible page. The file name ("Quote 4800.pdf") and the document title are two common places. Rename the copy, and see [how to remove metadata from a PDF before sharing](/articles/how-to-remove-metadata-from-a-pdf-before-sharing/) if the title or other properties need clearing.
+
+## Recalculate before you type
+PDF editors treat a price as text. Nothing on the page updates by itself, so do the arithmetic first and write down every new figure. This is a quote in which one item changes from $1,500 to $1,750 and the tax is 10%:
+
+| Line | Old figure | New figure | How to get it |
+|---|---|---|---|
+| Installation | $1,500.00 | $1,750.00 | The agreed change |
+| Other items | $2,500.00 | $2,500.00 | Not affected |
+| Subtotal | $4,000.00 | $4,250.00 | Add the items |
+| Tax (10%) | $400.00 | $425.00 | Subtotal × 0.10 |
+| Total | $4,400.00 | $4,675.00 | Subtotal + tax |
+| Deposit (50%) | $2,200.00 | $2,337.50 | Total × 0.50 |
+
+One changed item produced five new figures. Tick each row off as you edit it. If a deposit has already been paid, do not change that line; leave it as paid and adjust the balance due instead.
+
+## Check the saved copy
+Close the file, open the saved copy again and go through these tests before you send it:
+
+1. Press Ctrl+F and search for each old figure. Every result should be one you meant to keep.
+2. Search for each new figure and confirm that it appears where you expect.
+3. Copy the edited lines into Notepad. You should see only the new amounts.
+4. Add up the items on a calculator and compare the result with the total.
+5. Look at the price column at 200% for digits that are out of line.
+6. If the file is a revised version, check that the date and version number say so.
+
+If your document is an invoice with several columns, [how to edit a PDF invoice without changing layout](/articles/how-to-edit-a-pdf-invoice-without-changing-layout/) covers alignment in more detail. When the validity date moves along with the price, follow [how to change a date in a PDF](/articles/how-to-change-a-date-in-a-pdf/).
 
 ## Use this responsibly
 Correcting your own quote or fixing a typo is normal. Changing someone else's invoice to mislead is fraud in many places. Keep the original file, and use Save as for the edited copy.
