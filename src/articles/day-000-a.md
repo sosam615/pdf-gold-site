@@ -401,7 +401,7 @@ title: How to Check if a PDF Redaction Is Secure
 description: Test whether a redacted PDF really hides the text: search, copy, inspect metadata and more. A simple checklist before you share a file.
 topic: redaction
 date: 2026-10-18
-modified: 2026-10-25
+modified: 2026-12-02
 faq: What is the fastest test for a redacted PDF? || Open the saved file, press Ctrl+F and search for a redacted word; then select the area, copy and paste it into a text editor.
 faq: Can metadata reveal redacted names? || Yes. Title, author and comments can contain names, so clear them as part of redaction.
 faq: Should I test the original or the saved copy? || Always test the saved copy you intend to share.
@@ -462,5 +462,29 @@ Search finds only the exact text you type, so build a short list of variants bef
 - **Comments and form fields:** a note or a filled field can hold the same name as the page text.
 
 The [black box test](/articles/does-drawing-a-black-box-redact-a-pdf/) explains why covers fail these checks, and [how to redact a scanned PDF document](/articles/how-to-redact-a-scanned-pdf-document/) covers the extra steps for scans.
+
+## Test every page, not only the pages you redacted
+A common weakness is to test the page you worked on and stop. Private details travel through a document in more places than the paragraph where they first appear. Before you share the file, go through it in a fixed order so that nothing depends on your memory.
+
+1. **Run the search tests first.** Search is quick and finds the easy leaks across all pages at once. Write down every hit and its page number.
+2. **Read each page at normal size.** Look at headers, footers, page numbers, captions, tables and footnotes. A case number is often repeated in a footer that you never clicked on.
+3. **Zoom in on every black bar.** At 400% you can see whether a letter edge, a descender or the top of a tall letter peeks out above or below the bar.
+4. **Copy the whole document into a text editor.** Scroll through the pasted text and look for the names and numbers on your list. Fragments are a sign of partial removal.
+5. **Check the properties and any comments.** Do this last, on the saved file, because saving is what clears the metadata.
+
+A small log helps when a document is long. Write the page number, the item and the result for each check, and mark each line as pass or fail. A log of ten lines is enough for most letters, and it gives you something to show a colleague or a client if they ask how you verified the file.
+
+## What a pass does not prove
+A clean result tells you that the tests you ran found nothing. It does not prove that nothing is there. Keep these limits in mind:
+
+- **Search only finds typed text.** A scanned page has no text until OCR runs, so a name in a photo of a letter will not appear in a search. Read those pages by eye.
+- **Misspellings slip through.** If the original wrote "Jon" and you searched for "John", the search passes while the name stays in view. Look at the page as well as the search results.
+- **Another person may recognise context.** Even with a name removed, an address, a job title and a date together can identify someone. Redaction removes the words you mark; it does not decide what is sensitive. For that decision, see [how to anonymize a PDF before publishing it](/articles/how-to-anonymize-a-pdf-before-publishing-it/).
+- **Older copies exist.** If you emailed the unredacted version earlier, or kept it in a shared folder, testing the new file does not recall the old one.
+
+## When to run the tests again
+Treat the checks as part of the sending process, not as a one-off. Run the full list again whenever you save a new version, whenever someone else edits the file after you, and before you attach it to an email or upload it. A change made after your last test, even a small typo fix, can reopen a page, so the last version you test must be the exact file you send.
+
+If you handle many files, keep a template of the checklist and your list of words to search for. Reusing the list stops you forgetting a variant, and the habit takes only a few minutes per document.
 
 Also read [does drawing a black box redact a PDF](/articles/does-drawing-a-black-box-redact-a-pdf/).

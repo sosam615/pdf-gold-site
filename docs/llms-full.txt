@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (62)
+## All guides (63)
+### How to Undo Changes in a PDF Editor
+https://pdf.gold/articles/how-to-undo-changes-in-a-pdf-editor/
+Undo and redo changes in a PDF editor with Ctrl+Z and Ctrl+Y, learn what undo can and cannot reverse, and protect your original with Save as.
+
 ### How to Draw on a PDF With a Pen
 https://pdf.gold/articles/how-to-draw-on-a-pdf-with-a-pen/
 Draw on a PDF with a pen tool for free, offline on Windows. Circle a figure, add an arrow, change the colour, undo a stroke and save a clean copy.
