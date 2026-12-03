@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (63)
+## All guides (64)
+### How to Copy Text From a Scanned PDF
+https://pdf.gold/articles/how-to-copy-text-from-a-scanned-pdf/
+Copy text from a scanned PDF by running OCR first. Free, offline steps in Gold PDF, plus fixes for garbled results, tables and Hebrew pages.
+
 ### How to Undo Changes in a PDF Editor
 https://pdf.gold/articles/how-to-undo-changes-in-a-pdf-editor/
 Undo and redo changes in a PDF editor with Ctrl+Z and Ctrl+Y, learn what undo can and cannot reverse, and protect your original with Save as.

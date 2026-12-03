@@ -464,7 +464,7 @@ title: How to Make a Scanned PDF Searchable
 description: Turn a scanned PDF into a searchable document with OCR. Free on Windows, offline, with a clear step-by-step and quality tips.
 topic: ocr
 date: 2026-10-18
-modified: 2026-11-02
+modified: 2026-12-03
 faq: Why can't I search my scanned PDF? || A scan is a picture without a text layer; searching needs OCR to add one.
 faq: Does making it searchable change the look? || No. The recognised text is invisible and sits under the image.
 faq: How do I know if a PDF is scanned? || Try selecting text or pressing Ctrl+F; if nothing is found, it is probably an image.
@@ -510,6 +510,42 @@ English and Hebrew work offline in Gold PDF. If your pages are in another langua
 Imagine a tenant has a 12-page lease that was printed, signed and scanned. They need to find every mention of the deposit. Pressing **Ctrl+F** finds nothing, which confirms the file is only images. They press **Ctrl+Shift+O**, wait while the pages are processed, and save under a new name. Searching for "deposit" now jumps between pages and highlights each hit. The pages look the same as before, because the recognised text is an invisible layer under the picture.
 
 Then they spot-check. On page 7 a number in a table was read as a letter, so one search misses it. They fix it with Edit text, save again, and search for a few more words as a final test. This small check matters because OCR is good but not perfect, and a missed word is invisible until you look for it.
+
+## Scanning habits that save time later
+Most OCR problems are decided at the scanner, not afterwards. A few minutes of preparation gives you a file that recognises well the first time.
+
+- **Choose 300 dpi.** It is the usual balance between accuracy and file size. Going far above it makes the file heavy without much gain, and going far below it blurs small print.
+- **Use greyscale or black and white for text pages.** Colour is only worth keeping for photos, stamps or coloured signatures.
+- **Lay the page flat.** Curved pages near a book spine are read poorly. Press the page down or scan one sheet at a time.
+- **Scan both sides when a sheet is printed on both.** A blank-looking back can still have a stamp or a note.
+- **Keep one document per file.** A single scan of twelve unrelated pages is hard to search and harder to share.
+
+If you only have a phone, hold it directly above the page, not at an angle, and switch off flash if it makes a bright patch. Gold PDF can also scan from a camera on laptops and phones and from scanners on Windows and Linux; on macOS use the camera or import images.
+
+## Checking a long document without reading every page
+After OCR on a long file, you do not need to proofread everything to learn how good the result is. Sample it instead.
+
+1. Pick three pages: one from the start, one from the middle and one near the end, ideally including a table.
+2. Search for two words you can see on each page. If both are found, that page is probably good.
+3. Search for a number that matters, such as an amount, a date or a reference. Numbers are where OCR slips most, because a zero can look like the letter O.
+4. Select a paragraph and paste it into Notepad to see what was really recognised. Odd symbols or broken words show where the scan was weak.
+
+If the sample fails, do not repair page by page straight away. Go back and rescan the weak pages, and then run recognition again on the replacement pages only. It is usually faster than correcting dozens of single words.
+
+## Searchable, editable and copyable are different things
+People often use these words as if they meant the same, so it helps to separate them.
+
+| Goal | What you need | How in Gold PDF |
+|---|---|---|
+| Find a word | An invisible text layer | Ctrl+Shift+O, then Ctrl+F |
+| Copy a paragraph into another program | The same text layer, reasonably accurate | Select the text and copy, then check it |
+| Change the wording on the page | A text layer plus a place to draw the new text | Press **E** and edit the recognised line |
+| Hide a name for good | Real removal, not a cover | Press **R**, then save |
+
+OCR makes the first two possible. Editing and redaction are separate steps that build on it, and neither one is automatic. Recognised lines are best-effort, so check any edit by looking at the page afterwards.
+
+## What OCR does not do
+OCR does not turn a picture into a clean typed document. It does not fix a crooked or blurry scan, it cannot reliably read handwriting, and it does not understand layout the way a person does, so complicated tables may come out with cells in a strange order. It also does not make the document smaller; the original images stay in the file. These limits are normal for OCR in any program, and knowing them helps you decide when a page is better retyped than recognised.
 
 ## When searchable is not enough
 A searchable PDF still shows the original image on screen, so the invisible layer can differ slightly from what you see. For reading and searching this rarely matters. For legal or financial work, treat the text layer as a helper and keep the visual page as the record.
