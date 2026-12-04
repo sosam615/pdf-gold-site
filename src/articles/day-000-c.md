@@ -1,9 +1,9 @@
 =====
 title: How to OCR a PDF Offline Without Uploading
-description: Run OCR on a PDF without uploading it to a website. Gold PDF recognises text on your own Windows PC, offline, free.
+description: Run OCR on a PDF without uploading it to a website. Gold PDF recognises text on your own computer or Android phone, offline and free.
 topic: ocr
 date: 2026-10-18
-modified: 2026-10-31
+modified: 2026-12-04
 faq: Can OCR work without internet? || Yes. Gold PDF bundles English and Hebrew, and other languages work offline after a one-time model download.
 faq: Why avoid online OCR for private documents? || Uploading sends your file to someone else's server; local OCR keeps it on your computer.
 faq: Is offline OCR slower? || It depends on your computer; a typical page takes several seconds.
@@ -11,9 +11,10 @@ faq: Is offline OCR slower? || It depends on your computer; a typical page takes
 To OCR a PDF offline without uploading it, use an editor that runs recognition on your own computer. Gold PDF does: open the scan, press Ctrl+Shift+O and the text is recognised locally, with English and Hebrew working fully offline.
 
 ## Quick steps
-1. Open the PDF in Gold PDF.
-2. Press Ctrl+Shift+O.
-3. Save the result.
+1. Open the PDF in Gold PDF with Ctrl+O.
+2. Press **Ctrl+Shift+O** and wait until every page is recognised.
+3. Press Ctrl+F and search for a word on the page to confirm it worked.
+4. Save a new copy with Ctrl+Shift+S, keeping the original scan.
 
 ## Why offline matters
 Contracts, medical letters, tax forms and IDs are exactly the files people scan. Online OCR sites require an upload, and you rarely know how long the file is kept. Local OCR avoids that exposure entirely.
@@ -50,15 +51,37 @@ Good recognition starts before you press the shortcut.
 
 OCR is a best-effort reading of pixels, not a guarantee. It is most likely to slip on similar-looking characters, such as zero and the letter O, or the digit one and a lowercase L. When a document matters, proofread names, amounts and identifiers against the image.
 
+## Online OCR versus offline OCR at a glance
+| Question | Online OCR site | Offline OCR in Gold PDF |
+|---|---|---|
+| Does the file leave your device? | Yes, it is uploaded | No, recognition runs locally |
+| Works without internet? | No | Yes for English and Hebrew; other languages after a one-time model download |
+| Account or sign-in needed? | Often | No |
+| Page or file-size limits? | Common on free plans | No page limit |
+| Who controls how long the file is kept? | The site operator | You |
+| Speed | Depends on your connection and their queue | Depends on your computer |
+
+Online tools can be convenient for a public flyer or a menu. The difference matters when the page holds something you would not post on a notice board.
+
+## Offline OCR on a laptop, a Linux desktop or a phone
+The same offline recognition is available on Windows, macOS, Linux and Android, so you can use whichever device holds the scan. On a laptop, this is useful when travelling: hotel and airport Wi-Fi is exactly where you should not be uploading a contract, and with Gold PDF you can switch the network off and still recognise the file. On Android, install the APK, open the PDF and run recognition on the phone itself; large scans take longer on a phone than on a desktop, so for a long document it can be faster to move the file to a computer. There is no iPhone version yet.
+
+If you start from paper, Gold PDF can also scan to PDF: with a scanner on Windows and Linux, or with the camera on laptops and phones (on macOS, camera or image import only). Scanning and recognition then both happen on your own device, with no step that involves a website.
+
+## A worked example: a medical letter on a train
+A user receives a three-page hospital letter as a scanned PDF and needs to search it for a medication name and copy a paragraph into a message to their family doctor. They are on a train with patchy mobile data and do not want the letter on any website. They open it in Gold PDF on their laptop, switch Wi-Fi off, press Ctrl+Shift+O and wait less than a minute. Ctrl+F finds the medication on page two. They copy the paragraph, compare the dosage figures with the image and correct one digit that was read as a letter. They save a searchable copy with Ctrl+Shift+S and add a password before sending it, so the letter stays protected on the way. At no point did the document touch the internet.
+
 ## Privacy beyond the upload
 Avoiding an upload removes the largest risk, but it is not the only one. Once the text is recognised it can be copied and searched, so a confidential file becomes easier to search by anyone who opens it. If you need to share a document, remove or hide the private parts first with a real redaction tool, not a black box, and consider adding a password. See [how to password protect a PDF for free](/articles/how-to-password-protect-a-pdf-for-free/) for the encryption step. Keep the working copy in a folder only you can open, and delete temporary exports you no longer need.
 
 ## What Gold PDF does and does not do here
-Gold PDF is a free Windows editor that works offline, needs no account and does not upload your document during recognition. It bundles English and Hebrew, and it adds an invisible text layer so the page keeps its look while becoming searchable. It does not read handwriting reliably, it cannot fix a badly distorted photo, so check the result on any page where accuracy matters.
+Gold PDF is a free PDF editor for Windows, macOS, Linux and Android (no iPhone version yet) that works offline, needs no account and does not upload your document during recognition. It bundles English and Hebrew, and it adds an invisible text layer so the page keeps its look while becoming searchable. It does not read handwriting reliably, it cannot fix a badly distorted photo, so check the result on any page where accuracy matters.
 
 > **Common mistakes**
 > - Using an online tool "just once" for a confidential page.
 > - Forgetting the language setting for non-Latin scripts.
+> - Assuming a tool is offline because it says so, without testing it with the network switched off.
+> - Saving over the original scan, so recognition cannot be repeated with better settings.
 
 See [how to OCR a scanned PDF for free](/articles/how-to-ocr-a-scanned-pdf-for-free/) and [is an online PDF editor safe for confidential documents](/articles/is-online-pdf-editor-safe-for-confidential-documents/).
 =====
