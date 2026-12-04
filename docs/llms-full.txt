@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (64)
+## All guides (65)
+### How to Convert a Scanned PDF to Editable Text
+https://pdf.gold/articles/how-to-convert-a-scanned-pdf-to-editable-text/
+Convert a scanned PDF to editable text with free offline OCR: edit it in place, copy it, or export it as a text file. Steps, checks and limits.
+
 ### How to Copy Text From a Scanned PDF
 https://pdf.gold/articles/how-to-copy-text-from-a-scanned-pdf/
 Copy text from a scanned PDF by running OCR first. Free, offline steps in Gold PDF, plus fixes for garbled results, tables and Hebrew pages.
@@ -228,7 +232,7 @@ Turn a scanned PDF into a searchable document with OCR. Free on Windows, offline
 
 ### How to OCR a PDF Offline Without Uploading
 https://pdf.gold/articles/how-to-ocr-a-pdf-offline-without-uploading/
-Run OCR on a PDF without uploading it to a website. Gold PDF recognises text on your own Windows PC, offline, free.
+Run OCR on a PDF without uploading it to a website. Gold PDF recognises text on your own computer or Android phone, offline and free.
 
 ### How to OCR a Scanned PDF for Free
 https://pdf.gold/articles/how-to-ocr-a-scanned-pdf-for-free/
