@@ -70,7 +70,7 @@ title: Best Free PDF Editor With OCR
 description: Which free PDF editors include OCR? What to check — offline, languages, accuracy, editing after OCR — and how Gold PDF handles scans.
 topic: compare
 date: 2026-10-18
-modified: 2026-11-11
+modified: 2026-12-05
 faq: Is there a free PDF editor with built-in OCR? || Yes. Gold PDF includes OCR that runs on your computer, with English and Hebrew offline and more languages on demand.
 faq: Do online OCR sites keep my file? || Policies differ; uploading means trusting a third party. Local OCR avoids that.
 faq: Can I edit text after OCR? || Yes, recognised lines can be edited with Edit text.
@@ -99,7 +99,7 @@ When people search for a free PDF editor with OCR, they usually find three diffe
 | Free tier of a paid editor | Often local, sometimes cloud | OCR inside the editor | OCR may be locked to the paid plan, or saved files are watermarked |
 | Free desktop editor with built-in OCR | Stays on your computer | Searchable PDF you can keep editing | Limited to the platforms it supports |
 
-Gold PDF is in the third group: it runs on Windows 10 and 11, recognises the page on your own machine and leaves the result in the same file. Details of free plans elsewhere change often, so test any tool on a sample page before trusting it with real documents.
+Gold PDF is in the third group: it runs on Windows, macOS, Linux and Android (no iPhone version yet), recognises the page on your own machine and leaves the result in the same file. Details of free plans elsewhere change often, so test any tool on a sample page before trusting it with real documents.
 
 ## What you can do after recognition
 OCR is only the first step. The reason to want it inside an editor, rather than as a separate converter, is everything that comes after:
@@ -116,6 +116,29 @@ Language support is where many OCR tools quietly fall short. A tool can be excel
 ## A short example
 A small accounting office scans signed client letters at 300 dpi and keeps them as PDFs. A client asks for the letter that mentions a specific reference number from two years ago. The scans have never been recognised, so search finds nothing. The bookkeeper opens the likely files in Gold PDF, presses Ctrl+Shift+O on each, and searches for the reference. The third file has it. Before forwarding the letter, they redact another client's name that appears in the copy list, save, reopen the file and search for that name to confirm it is gone. Nothing left the office computer at any step.
 
+## A ten-minute test for any OCR editor
+Feature lists rarely tell you how a tool behaves on your own documents. Before you commit to one, run the same short test in each candidate. Pick three pages that represent your real work: a clean typed letter, a page with a table or two columns, and your hardest page, such as a faded copy or a phone photo.
+
+1. **Recognise all three pages** and note whether the tool asked you to upload, sign in or pay.
+2. **Search for five words** you can see on each page, including one number and one name. Count how many are found.
+3. **Copy a paragraph** into a text editor and check the line order, especially on the two-column page.
+4. **Read every number** on the table page against the image: amounts, dates, reference codes.
+5. **Save and reopen** the file. Check that search still works and that no watermark or banner was added.
+6. **Try to fix one wrong word** inside the PDF. If the tool cannot edit after recognition, you will need a second program for every correction.
+
+| Test | What a good result looks like | Warning sign |
+|---|---|---|
+| Upload or local | Recognition runs with no internet connection | Asks to upload or sign in first |
+| Search | Nearly all test words found | Numbers or names regularly missed |
+| Copy | Lines come out in reading order | Columns mixed together |
+| Save | Same file, same look, still searchable | Watermark, page cap or lower image quality |
+| Edit after OCR | Wrong word fixed in place | Only export is possible |
+
+Write the results down for each tool. A tool that scores well on your hardest page will usually be fine on the easy ones; the reverse is not true.
+
+## Language support in practice
+"Supports 100 languages" means little if your language is one that needs a separate download, an internet connection or a paid plan. Check three things: whether your language is included from the start, whether it works offline, and whether right-to-left text pastes correctly into the programs you use. In Gold PDF, English and Hebrew are bundled; other languages may need a one-time model download and then also work offline. For a focused walkthrough of right-to-left recognition, see [how to OCR a Hebrew PDF](/articles/how-to-ocr-a-hebrew-pdf/).
+
 For a step-by-step walkthrough without uploading anything, see [how to OCR a PDF offline without uploading](/articles/how-to-ocr-a-pdf-offline-without-uploading/).
 
 > **Common mistakes**
@@ -124,6 +147,10 @@ For a step-by-step walkthrough without uploading anything, see [how to OCR a PDF
 > - Picking a tool whose free plan stamps a watermark on the saved file.
 > - Not verifying digits in invoices.
 > - Uploading sensitive scans to unknown sites.
+
+## What Gold PDF does and does not do
+Gold PDF is free, works offline, has no account and adds no watermark. It recognises scans with Ctrl+Shift+O, keeps the original page look, and lets you search, copy, edit with E, redact with R and export the recognised text. It does not read handwriting reliably, cannot rescue a badly blurred photo and does not turn a scan into a formatted word processor document, so proofread important numbers against the image.
+
 =====
 title: Best Free PDF Editor Without Watermark
 description: Many free PDF editors stamp a watermark on your file. How to find one that does not, and what Gold PDF includes for free on Windows.
