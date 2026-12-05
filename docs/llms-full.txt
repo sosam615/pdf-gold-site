@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (65)
+## All guides (66)
+### How to OCR a Hebrew PDF
+https://pdf.gold/articles/how-to-ocr-a-hebrew-pdf/
+OCR a scanned Hebrew PDF for free and offline: right-to-left text, nikud, mixed Hebrew and English lines, and how to check the result before you use it.
+
 ### How to Convert a Scanned PDF to Editable Text
 https://pdf.gold/articles/how-to-convert-a-scanned-pdf-to-editable-text/
 Convert a scanned PDF to editable text with free offline OCR: edit it in place, copy it, or export it as a text file. Steps, checks and limits.
