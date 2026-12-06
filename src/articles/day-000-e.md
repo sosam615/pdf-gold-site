@@ -90,7 +90,7 @@ title: Best Free PDF Redaction Tool for Windows
 description: What makes a good free PDF redaction tool: real content removal, metadata cleaning, OCR and offline use — and how Gold PDF measures up.
 topic: compare
 date: 2026-10-18
-modified: 2026-11-13
+modified: 2026-12-06
 faq: What makes a redaction tool trustworthy? || It must remove the underlying text and image data, clear metadata and let you verify the saved file.
 faq: Is Gold PDF's redaction real? || Redacted pages are rebuilt on save so the original content is not in the file; verify by searching the saved PDF.
 faq: Can it redact scans? || Yes, run OCR first so words can be found and redacted.
@@ -138,6 +138,40 @@ Scans are where many free tools fall short. A scan is an image, so a word search
 
 ## Who a free offline tool suits
 A free desktop tool fits people who redact occasionally and care about privacy: a tenant sending bank statements, a small business sharing a contract, an HR team removing a salary before forwarding a letter. Because nothing is uploaded, it also suits files that should never touch a third-party server. Teams that redact thousands of pages a week, need audit logs, or must follow a specific court or agency workflow may need dedicated case software instead.
+
+## Types of free redaction options on Windows
+"Free" covers several very different kinds of tool. Before choosing, it helps to know which kind you are looking at, because each has a different risk profile.
+
+| Type of tool | Where the file goes | Typical catch | Good for |
+|---|---|---|---|
+| Free desktop editor with true redaction | Stays on your PC | Fewer workflow features than paid case software | Occasional private redaction |
+| Free tier of a paid desktop editor | Stays on your PC | Redaction often locked behind a subscription; some add watermarks | Trying a paid product |
+| Online redaction website | Uploaded to a server | You cannot verify deletion of your copy; daily limits | Non-sensitive files only |
+| Drawing tools in a viewer | Stays on your PC | Only covers content; text remains underneath | Visual mark-up, not secrets |
+| Print to PDF after covering | Stays on your PC | Text often survives the print; metadata may remain | Not recommended for redaction |
+
+The first row is the one that combines no cost, no upload and real removal. Gold PDF sits there. If you are weighing the online option, read [is an online PDF editor safe for confidential documents](/articles/is-online-pdf-editor-safe-for-confidential-documents/) first.
+
+## A worked example: redacting a bank statement on Windows
+A tenant is asked to send three months of bank statements to a letting agent, who only needs to see the name, the salary deposits and the balance. Everything else, including the full account number and the list of purchases, should go.
+
+1. They open the first statement in Gold PDF and press **Ctrl+F** for the account number. The statement was downloaded from online banking, so the text is real and the search finds it on every page. (Had it been a scan, they would run Ctrl+Shift+O first.)
+2. They press **R** and draw Redact boxes over the account number on each page, leaving the last four digits visible so the agent can match it.
+3. They draw a wider Redact box over the block of purchase lines, keeping the salary lines and the closing balance.
+4. They save under a new name with Ctrl+Shift+S. The affected pages are rebuilt, and orphaned objects and metadata are removed.
+5. They reopen the saved copy and search for the full account number and for a shop name from the purchases. Both searches find nothing. A search for the word "salary" still works, so the kept text is intact.
+6. They repeat for the other two months and send only the redacted copies.
+
+The whole job takes a few minutes per file, and the original statements never leave the computer.
+
+## Questions to ask before you trust any free tool
+- **Does it say what happens to the covered text?** Look for words like "removed" or "deleted", not just "hidden" or "blacked out".
+- **Does it handle images and scans,** or only typed text?
+- **Does it clear document properties** such as title and author?
+- **Does it require an upload or an account?** Either is a reason to stop and think for sensitive files.
+- **Can you verify the result yourself** with search and copy, without trusting a status message?
+
+A tool that answers all five well is worth keeping. One that cannot answer the first should not be used for anything that matters.
 
 ## Limits
 Rebuilt pages are images with a text layer, so file sizes can grow. It does not provide court-specific templates, redaction logs or batch automation, and it has no iPhone version yet.
