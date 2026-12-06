@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (66)
+## All guides (67)
+### How to OCR an Arabic PDF Document
+https://pdf.gold/articles/how-to-ocr-an-arabic-pdf-document/
+OCR a scanned Arabic PDF on your own computer: joined letters, dots, diacritics, Arabic and Western digits, mixed lines, and how to check the result.
+
 ### How to OCR a Hebrew PDF
 https://pdf.gold/articles/how-to-ocr-a-hebrew-pdf/
 OCR a scanned Hebrew PDF for free and offline: right-to-left text, nikud, mixed Hebrew and English lines, and how to check the result before you use it.
