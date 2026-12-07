@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (67)
+## All guides (68)
+### How to Search Inside a Scanned PDF
+https://pdf.gold/articles/how-to-search-inside-a-scanned-pdf/
+Ctrl+F finds nothing in a scanned PDF because the pages are pictures. Run OCR, then search every page, and catch the words a search can miss.
+
 ### How to OCR an Arabic PDF Document
 https://pdf.gold/articles/how-to-ocr-an-arabic-pdf-document/
 OCR a scanned Arabic PDF on your own computer: joined letters, dots, diacritics, Arabic and Western digits, mixed lines, and how to check the result.
