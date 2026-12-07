@@ -156,7 +156,7 @@ title: Best Free PDF Editor Without Watermark
 description: Many free PDF editors stamp a watermark on your file. How to find one that does not, and what Gold PDF includes for free on Windows.
 topic: compare
 date: 2026-10-18
-modified: 2026-11-12
+modified: 2026-12-07
 faq: Why do free PDF editors add watermarks? || Watermarks push users to a paid plan; they appear on exported or saved files.
 faq: Does Gold PDF add a watermark? || No. Gold PDF is free with no watermark, page limit or trial period.
 faq: How can I test for a watermark? || Edit a sample file, save it and open the result before using the tool on something important.
@@ -209,6 +209,40 @@ Use a sample file, never your real document, and do this in order:
 5. Try the exact feature you need, for example redact one word, then search the saved file for that word.
 
 If anything fails, you have lost five minutes instead of a deadline. Redaction deserves the extra test: a tool that only draws a box leaves the words underneath, as explained in [does drawing a black box redact a PDF](/articles/does-drawing-a-black-box-redact-a-pdf/).
+
+## If a tool has already stamped your file
+Sometimes you only discover the mark after saving. Do not keep editing the stamped copy. Work through these steps instead.
+
+1. **Go back to the original.** If you saved under a new name, your untouched file is still there. Open that one and redo the work in a tool without the limit.
+2. **Look for an earlier version.** Check your email attachments, downloads folder or cloud backup for the file as it was before the edit.
+3. **Check what else changed.** Compare page count, image sharpness, form fields and links between the original and the stamped copy.
+4. **Redo rather than cover.** Painting a white box over a stamp can hide text and pictures underneath it, and the mark may still be stored in the file.
+
+Removing a mark that a vendor places on its free tier may also be against that vendor's terms, and marks on someone else's document, such as a photographer's proof or a publisher's sample, protect their rights. Starting again from a clean original is the safe route in every case.
+
+## Your own watermark is a different thing
+A watermark you add on purpose is useful. It tells the reader how a copy should be treated, and it travels with every page. The difference is who chose it and what it says.
+
+| Situation | Suggested text | Where to apply it |
+|---|---|---|
+| Unfinished proposal sent for comments | DRAFT | All pages |
+| Contract shared before signing | NOT FOR SIGNATURE | All pages |
+| Sensitive internal report | CONFIDENTIAL | All pages |
+| ID copy sent to a landlord | For rental application only | The pages with the ID |
+| Sample of paid work | SAMPLE | The pages you show |
+
+In Gold PDF the watermark tool lets you type your own text, pick a colour and opacity, place it diagonally or flat, and choose which pages receive it. Keep the opacity low enough that the page underneath stays readable, and save the result as a new file so you also keep a clean copy.
+
+Treat a watermark as a label, not a lock. It discourages casual reuse, but a determined person may be able to remove or work around it. It does not hide anything either: for private numbers or names, use redaction, and to control who can open the file, add a password.
+
+## Questions to ask before choosing an editor
+- Does saving, printing and exporting all give a clean page?
+- Are the features you need included, or only listed with a lock icon?
+- Does it work without an account and without sending your file to a server?
+- Is there a page count, file size or daily task limit?
+- Will it still work next year without a payment?
+
+If any answer is unclear from the vendor's own pages, run the test above on a sample file. The saved result is better evidence than a headline on a download page.
 
 ## What Gold PDF gives you free
 Edit text, redaction, OCR, forms, signatures, AES-256 passwords, page tools, tabs, search and Gold AI with your own key. See [best free A alternative for Windows](/articles/best-free-a-alternative-for-windows/) and the page [Free PDF editor for Windows](/free-pdf-editor-windows/).
