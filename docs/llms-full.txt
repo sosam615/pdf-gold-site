@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (68)
+## All guides (69)
+### Why Is My PDF Not Searchable
+https://pdf.gold/articles/why-is-my-pdf-not-searchable/
+Search finds nothing in your PDF? It is usually a scan, but not always. Diagnose the cause in two minutes and apply the fix that matches it.
+
 ### How to Search Inside a Scanned PDF
 https://pdf.gold/articles/how-to-search-inside-a-scanned-pdf/
 Ctrl+F finds nothing in a scanned PDF because the pages are pictures. Run OCR, then search every page, and catch the words a search can miss.
