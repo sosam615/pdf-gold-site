@@ -110,7 +110,7 @@ title: How to Edit Text in a PDF for Free
 description: Edit the words already inside a PDF for free on Windows: click a line, retype it, save. Offline, no account and no watermark with Gold PDF.
 topic: editing
 date: 2026-10-18
-modified: 2026-10-27
+modified: 2026-12-08
 faq: Can I edit existing text in a PDF for free? || Yes. In Gold PDF choose Edit text, click a line and type the new words; it matches size and colour.
 faq: Will the layout change? || The new text is placed in the same position with the same size and colour. Much longer text may need manual adjustment.
 faq: Can I edit a scanned PDF? || Yes, after running Recognize text (OCR).
@@ -166,6 +166,42 @@ Say you exported your CV to PDF, sent it to a friend for a check, and the origin
 6. Press Ctrl+S. Reopen the file and press Ctrl+F for the old phone number. There are no results, because the old line is gone from the saved page.
 
 That last check matters if you are sending the file to several employers: you do not want an older number still sitting in the text layer.
+
+## When a line will not edit the way you expect
+Most surprises come from how the PDF was made, not from anything you did. This table covers the usual ones.
+
+| What you see | Likely reason | What to try |
+|---|---|---|
+| No dotted boxes appear after pressing E | The page is a picture, such as a scan or photo | Run Recognize text (Ctrl+Shift+O), then press E again |
+| A word you can see has no box around it | It is part of a logo, image or drawing | Treat it as a picture: cover it and add new text, or ask for the source file |
+| One sentence is split into several boxes | The file stores it as separate pieces | Edit each piece, keeping the spacing in mind |
+| The new letters look slightly different | The original font is unusual | Compare with the lines around it at high zoom |
+| The line cannot be edited on a sideways page | Rotated text is not editable | Turn the page upright first |
+
+If you need to rewrite several paragraphs, move sections around or change the whole design, a PDF editor is the wrong place to do it. Find the word processor or design file that produced the PDF, make the changes there and export again. Line-by-line editing is meant for corrections.
+
+## Another example: updating an event notice
+A club secretary has a one-page PDF notice for the annual meeting. The venue has changed, the start time has moved from 18:00 to 19:00, and nobody can find the file it was made from.
+
+1. Open the notice and press **Ctrl+Shift+S** to save "meeting-notice-updated.pdf".
+2. Press **Ctrl+F** and search for the old venue name. It appears twice, in the heading area and in the directions.
+3. Press **E**, click the first line that names the old venue and retype it in full with the new one. Repeat for the second.
+4. Search for "18:00" and change that line to 19:00.
+5. Read the whole page once. A line saying "doors open at 17:30" no longer makes sense, so it becomes 18:30.
+6. Save, reopen the file and search again for the old venue and time.
+
+Step 5 is the one people skip. Search finds the words you thought of, while reading the page finds the ones you did not, such as a door time, a parking hint or a map caption that still points to the old address.
+
+## Check the result before you send it
+A short check takes a minute and catches most problems:
+
+- **Reopen the saved copy.** Judge the file you will send, not the one still on screen.
+- **Search for the old wording.** Any match is either a line you missed or a place where the same words appear on purpose.
+- **Zoom in on each changed line.** Look for overlap with neighbouring text, table borders and pictures.
+- **View it on a second device** if the document matters, since a phone screen makes spacing problems easy to notice in a different way.
+- **Mind signed documents.** Changing a file after it was signed can invalidate a digital signature, and altering an agreed document without the other side knowing is not acceptable. Send a new version and have it signed again.
+
+For smaller, specific jobs there are separate guides: [how to correct a typo in a PDF](/articles/how-to-correct-a-typo-in-a-pdf/), [how to change a date in a PDF](/articles/how-to-change-a-date-in-a-pdf/) and [how to undo changes in a PDF editor](/articles/how-to-undo-changes-in-a-pdf-editor/).
 
 ## Other ways to change a PDF
 - Add new text anywhere with the Text tool (T).
