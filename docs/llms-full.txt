@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (69)
+## All guides (70)
+### How to Tell If a PDF Is Scanned
+https://pdf.gold/articles/how-to-tell-if-a-pdf-is-scanned/
+Is your PDF a scan or real text? Five quick checks, from selecting a word to zooming in, tell you in under a minute and show what to do next.
+
 ### Why Is My PDF Not Searchable
 https://pdf.gold/articles/why-is-my-pdf-not-searchable/
 Search finds nothing in your PDF? It is usually a scan, but not always. Diagnose the cause in two minutes and apply the fix that matches it.
