@@ -259,7 +259,7 @@ title: Best Offline PDF Editor for Windows 11
 description: An offline PDF editor keeps documents on your PC. What to look for on Windows 11 and how Gold PDF edits, redacts and OCRs without internet.
 topic: compare
 date: 2026-10-18
-modified: 2026-11-05
+modified: 2026-12-09
 faq: Does Gold PDF work on Windows 11? || Yes, on Windows 10 and 11 (64-bit).
 faq: What needs internet? || Only the optional Gold AI, and downloading OCR models for languages beyond English and Hebrew the first time.
 faq: Is installation per-user? || Yes. No admin rights are needed.
@@ -307,6 +307,40 @@ Every desktop editor makes its own trade-offs, so check current terms before you
 An offline editor is the sensible default whenever the document is something you would not post on a public notice board. That includes signed contracts, employment letters, identity scans, medical letters, invoices with bank details and tax returns. It is also the right choice when you work on a train, on a site with poor signal, or on a company laptop where uploading files to outside services is against policy.
 
 A worked example: an accountant receives a client's year-end statement as a PDF containing account numbers and addresses. She needs to correct a misspelled company name, cover the account numbers before forwarding a copy to a colleague, and send it protected with a password. On Windows 11 she double-clicks the file, presses **E** to fix the name, presses **R** over the account numbers, and uses Save as with a password. The whole job takes a few minutes, nothing leaves the PC until she chooses to attach the finished copy to an email, and she can run the job on a flight with no wifi. For the redaction step see [how to redact bank account numbers in a PDF](/articles/how-to-redact-bank-account-numbers-in-a-pdf/).
+
+## Setting up Windows 11 for offline PDF work
+A few minutes of setup makes an offline editor feel like part of Windows rather than a program you have to remember to open.
+
+**Make it the default for PDF files.** Windows 11 often opens PDFs in the browser unless you change it. Right-click any PDF in File Explorer, choose **Open with**, then **Choose another app**, pick Gold PDF and select **Always**. You can also go to **Settings > Apps > Default apps**, search for ".pdf" and change it there. From then on a double-click opens the file locally instead of in a browser tab next to your web accounts.
+
+**Scan straight to PDF.** If a scanner is connected to the PC, Gold PDF can scan pages directly into a PDF, and a laptop camera works for a quick capture. Scanning into the editor skips saving images and combining them by hand, and nothing passes through a scanning website or a phone app account. Run **Ctrl+Shift+O** afterwards so the new pages become searchable.
+
+**Print without leaving the editor.** **Ctrl+P** prints with a page range, which is handy when only the signature page or one appendix needs paper.
+
+**Keep a clean working folder.** Create one local folder, outside any synced cloud folder, for documents in progress. Save edited copies there with **Ctrl+Shift+S** and keep the original untouched until you are sure the job is done.
+
+## Everyday offline jobs on Windows 11
+Most daily PDF work needs no connection at all. This table maps common jobs to the matching Gold PDF tool:
+
+| Job | How in Gold PDF | Offline? |
+|---|---|---|
+| Fix a typo or a date | Edit text with **E** | Yes |
+| Remove a name or account number | Redact with **R**, then save | Yes |
+| Make a scan searchable | **Ctrl+Shift+O** (English, Hebrew bundled) | Yes |
+| Fill and sign a form | Form fields, signatures library | Yes |
+| Combine receipts into one file | Images to PDF | Yes |
+| Send a lighter copy | Reduce file size | Yes |
+| Split out a few pages | Extract range or split | Yes |
+| Number the pages or add a watermark | Page numbers, watermark | Yes |
+| Protect before emailing | Password with AES-256 | Yes |
+| Summarise or ask questions | Gold AI with your own key | No, needs internet |
+
+One note on Reduce file size: it rebuilds pages as images with a searchable text layer, and forms and links are not kept in that copy. Keep the original for anything you may need to fill in or click later.
+
+## A second example: a home office with poor signal
+Consider a freelancer who works from a rural home with an unreliable connection. Each month they receive supplier invoices by email, download them while the signal holds, and then do the rest offline. They open each invoice in Gold PDF, highlight the amounts that need checking, add a sticky note where a figure does not match the order, and save each checked copy into the month's folder for their bookkeeper. Two paper receipts go through the scanner straight into a PDF, followed by OCR so the bookkeeper can search for supplier names. Before sending, they add page numbers to the longest statement and protect each file with a password. Only the final email needs the internet, and if the connection drops halfway through the afternoon, the work does not stop.
+
+The point is that offline work is about control as much as privacy: the document, the tools and the timing all stay on your machine. For more on choosing a tool, see the [free PDF editor for Windows](/free-pdf-editor-windows/) page.
 
 ## What an offline editor does not do
 Be realistic about limits. Gold PDF has no iPhone version yet. It does not offer cloud storage or shared online review, and it does not do prepress, accessibility tagging or cloud signing. Plain Whiteout covers content without removing it, so use Redact for anything sensitive. If your job needs real-time collaboration between several people in a browser, an offline tool is the wrong shape for it, and you should decide knowingly which trade-off matters more.
