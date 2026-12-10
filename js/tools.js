@@ -188,6 +188,11 @@
     async unlock() {
       const pw = val('password');
       let d; try { d = await PDFLib().PDFDocument.load(await buf(files[0]), { password: pw }); } catch (e) { throw new Error(pw ? 'Wrong password, or this file uses an unsupported lock.' : 'Enter the PDF password.'); }
+      // drop the old cross-reference and encryption objects, or the copy still claims to be encrypted
+      for (const [ref, o] of d.context.enumerateIndirectObjects()) {
+        const dict = o && (o.dict || o), type = dict && dict.get && String(dict.get(PDFLib().PDFName.of('Type')));
+        if (type === '/XRef' || type === '/ObjStm' || (dict && dict.get && dict.get(PDFLib().PDFName.of('Filter')) && String(dict.get(PDFLib().PDFName.of('Filter'))) === '/Standard')) d.context.delete(ref);
+      }
       return [{ name: base(files[0]) + '-unlocked.pdf', blob: pdfBlob(await d.save()) }];
     }
   };
