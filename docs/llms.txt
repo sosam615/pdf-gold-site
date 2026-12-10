@@ -4,7 +4,7 @@
 
 ## Facts
 - Price: free, no account, no watermark, no trial period.
-- Current version: 1.1.0. Platforms: Windows 10 and 11 64-bit (installer about 118 MB, Lite about 93 MB), macOS (Apple Silicon and Intel), Linux (AppImage, deb) and Android (APK). No iPhone download yet.
+- Current version: 1.1.1. Platforms: Windows 10 and 11 64-bit (installer about 118 MB, Lite about 93 MB), macOS (Apple Silicon and Intel), Linux (AppImage, deb) and Android (APK). No iPhone download yet.
 - Scanning: USB and network scanners on Windows (WIA) and Linux (SANE); camera scanning on laptops and phones; on macOS use the camera or import images. On Android the system document scanner finds page edges.
 - Also: printing, selectable text, clickable links, bookmarks, crop, document properties, export to images or text, reduce file size.
 - Privacy: files never leave the computer. The optional AI feature sends only the open document's text lines and the user's instruction to the provider the user chooses, only when they press Run.
