@@ -342,7 +342,7 @@ title: How to Password Protect a PDF for Free
 description: Add a password to a PDF for free with AES-256 encryption on Windows. Offline, no upload, no account. Step by step with Gold PDF.
 topic: security
 date: 2026-10-18
-modified: 2026-11-07
+modified: 2026-12-10
 faq: What encryption does Gold PDF use? || AES-256 password encryption when you save a protected PDF.
 faq: Can Gold PDF open a PDF if I forgot the password? || No. It opens protected files only when you enter the correct password.
 faq: How do I remove the password? || Open the file, choose Password, click Remove password and save a new copy.
@@ -393,6 +393,33 @@ Gold PDF opens protected PDFs when you type the correct password, so you can edi
 To change a password, open the file with the old one, choose **Protect → Password**, remove the old password, set the new one and save a new copy. To remove protection completely, choose **Remove password** and save. Do this only on your own computer, and delete unprotected copies you no longer need.
 
 All of this happens on your PC. Gold PDF works offline, so neither the file nor the password is sent to a server, which matters when the document is confidential. If you sign a document before sending it, sign first and add the password last: [how to sign a PDF without printing](/articles/how-to-sign-a-pdf-without-printing/).
+
+## A passphrase checklist before you encrypt
+The encryption is only as hard to get past as the password you choose. AES-256 protects the contents well, but someone who has the file can keep trying common words, names and dates. Length and unpredictability are what stop that.
+
+| Type of password | Example pattern | Verdict |
+|---|---|---|
+| A name plus a year | A pet's name and a birth year | Avoid, easy to guess for anyone who knows you |
+| A single dictionary word with a symbol | One word followed by "!" | Avoid, a very common pattern |
+| The recipient's ID or phone number | Digits only | Weak, other people often know these |
+| Four or five unrelated words | Random objects, separated by dashes | Good and easy to say aloud |
+| A long random string from a password manager | 16 or more mixed characters | Strongest, but harder to dictate |
+
+Do not copy any example from a website, including this one. Make your own. If you will read the password over the phone, unrelated words are far less error-prone than symbols and mixed capitals. Agree on whether spaces or dashes sit between the words, because the password must match exactly, including upper and lower case.
+
+## If the recipient cannot open the protected PDF
+A failed password prompt is usually something small. Work through these before sending the file again:
+
+1. **Check capitals and keyboard language.** Caps Lock, or a keyboard still set to another language, changes what is typed without showing it.
+2. **Watch for extra spaces.** A password pasted from a text message can pick up a space at the start or end. Typing it by hand avoids this.
+3. **Update the viewer.** AES-256 is widely supported by current PDF readers, but a very old app may fail. Ask the recipient to try an up-to-date one.
+4. **Confirm they have the right file.** An older copy with a different passphrase may still be sitting in their inbox. Include a date or version in the file name.
+5. **Check the download.** A partly downloaded or damaged attachment can refuse to open. Send it again if the file size does not match yours.
+
+If none of this works, open your own protected copy and type the password you sent. If it fails for you too, create a fresh protected copy from your unprotected original and test it before sending.
+
+## Protecting several files at once
+When a set of documents belongs together, such as a year of statements, you can merge them into one PDF first and protect the combined file. The recipient then types one password once, and nothing gets left behind. Keep the files separate if different people should see different documents, and give each person their own passphrase. See [how to merge two PDF files into one](/articles/how-to-merge-two-pdf-files-into-one/) for the first step. Check the merged page order before you encrypt, and name the file so it is clear what is inside without revealing private details, since a file name stays readable even when the contents are locked.
 
 ## Sharing securely
 Send the file and the password by different channels. For sensitive data also clear metadata first: [how to remove metadata from a PDF](/articles/how-to-remove-metadata-from-a-pdf-before-sharing/).

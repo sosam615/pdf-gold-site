@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (70)
+## All guides (71)
+### How to Improve OCR Accuracy on Scanned Documents
+https://pdf.gold/articles/how-to-improve-ocr-accuracy-on-scanned-documents/
+Get better OCR results from scans: rescan at 300 dpi, keep pages straight and evenly lit, match the language, then proofread what matters.
+
 ### How to Tell If a PDF Is Scanned
 https://pdf.gold/articles/how-to-tell-if-a-pdf-is-scanned/
 Is your PDF a scan or real text? Five quick checks, from selecting a word to zooming in, tell you in under a minute and show what to do next.
