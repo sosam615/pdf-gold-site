@@ -187,7 +187,7 @@ title: How to Edit a PDF Using AI
 description: Edit a PDF with AI by describing the change. Gold PDF proposes line-by-line edits with your own API key and applies only what you approve.
 topic: ai
 date: 2026-10-18
-modified: 2026-11-14
+modified: 2026-12-11
 faq: Can AI edit a PDF? || Yes. Gold AI reads the document's text lines, proposes changes from your instruction and lets you approve each one before applying.
 faq: Which AI providers work? || Google Gemini, Claude, OpenAI, OpenRouter, Groq, Mistral and others, using your own API key.
 faq: Is my document uploaded? || Only the text lines and your instruction go to the provider you choose, and only when you press Run.
@@ -242,6 +242,31 @@ A small shop has a four-page PDF price list with "Spring 2026" in the header of 
 5. They search with Ctrl+F for "Spring" to confirm nothing was missed, check the edited lines at 150% zoom and save.
 
 Only the text lines and the two instructions went to the provider; the prices were never altered because every proposed change was visible before it was applied.
+
+## How to review AI edits before and after you apply them
+Reviewing is the part of AI editing that protects you, so give it a fixed routine. The list Gold AI shows is short enough to read, and each entry places the old line next to the new one.
+
+| Check | What to look for | If it fails |
+|---|---|---|
+| Numbers | Prices, dates, quantities and reference codes that changed when they should not | Untick the line |
+| Names | People, companies and product names respelled or "corrected" | Untick, then name them as off limits in the next run |
+| Meaning | Words such as "may", "must" or "not" that were softened, added or dropped | Untick and edit by hand |
+| Length | A new line much longer than the old one | Ask for shorter wording, or press E and trim it |
+| Coverage | Places you expected to change that are missing from the list | Search with Ctrl+F and fix them yourself |
+
+After applying, read the changed pages as a reader would, not only as a list of lines. A sentence can run across two or three lines, and a change to one of them may no longer join smoothly with the next. Zoom in on those spots and adjust them with Edit text.
+
+Then search for the old wording. If you replaced a company name, search for the old name and for any short form of it. A name that is split across two lines, hyphenated at a line end or part of a picture such as a logo may be left behind. Pictures are not text lines, so Gold AI does not change wording inside them.
+
+## When not to use AI to edit a PDF
+Some jobs are better kept away from AI altogether:
+
+- **Hiding information.** Replacing a name with other words is not redaction. To remove sensitive content permanently, use the Redact tool (R) and save, which rebuilds the affected pages. See [redacting a PDF](/redact-pdf/).
+- **Signed documents.** Changing the text of a document someone has already signed alters what they agreed to. Ask for a new version and a new signature.
+- **Material you are not allowed to share.** If a contract, policy or employer rule forbids sending the text to an outside service, edit by hand. Manual editing, OCR and redaction in Gold PDF all work offline.
+- **A single small fix.** Setting up a provider for one typo takes longer than pressing E.
+
+Keep the original file under its own name whichever way you work. If a run produces something you do not like, you can close the edited copy and begin again from the untouched version, or press undo straight after applying.
 
 ## Privacy
 Nothing is sent until you press Run, and only to the provider you configured. The rest of Gold PDF, including editing, OCR, redaction and passwords, works offline. If a document is highly confidential, redact first or skip AI, and check your provider's own terms on how it handles requests.
