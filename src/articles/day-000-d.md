@@ -3,7 +3,7 @@ title: Best Free A Alternative for Windows
 description: Looking for a free A alternative on Windows? What to compare — editing, redaction, OCR, price, privacy — and where Gold PDF fits.
 topic: compare
 date: 2026-10-18
-modified: 2026-11-08
+modified: 2026-12-12
 faq: What is the best free alternative to A? || It depends on your tasks. For text editing, true redaction, OCR, forms and passwords on Windows, Gold PDF is free and offline; check your own must-have features.
 faq: How much does A Pro cost? || Published list prices were about $19.99 a month on an annual plan in October 2026, but they vary by country and plan; verify on A's site.
 faq: What can Gold PDF not do? || It has no iPhone version yet, no prepress or accessibility-tagging tools and no cloud signing service.
@@ -57,6 +57,41 @@ A quick test tells you which kind you have: edit a sample file, save it, and ope
 
 ## Switching without losing work
 Moving away from a suite does not need to be a big project. Install the alternative alongside your current tool, so you can compare the two on the same files for a week or two. Your existing PDFs are standard files and open in any editor, so there is nothing to convert or export. Keep originals of anything important before you edit or redact it, and save edited versions with a new name. If you stored files in a cloud account that comes with a subscription, download the ones you still need before the subscription ends.
+
+## The smaller jobs a suite also handles
+People often stay with a paid suite because of the small, everyday jobs rather than the big features. It is worth checking these before you decide, because they are the ones you notice when they are missing. Gold PDF covers most of them in its free version.
+
+| Small job | Available in Gold PDF |
+|---|---|
+| Print only some pages | Print with a page range (Ctrl+P) |
+| Turn paper into a PDF | Scan to PDF from a scanner on Windows and Linux, or the camera on laptops and phones |
+| Mark up a draft | Highlight, underline, strikethrough, lines, arrows, ellipses and sticky notes |
+| Label a document | Stamps, a watermark and page numbers |
+| Tidy pages | Crop, rotate, duplicate, split and extract a page range |
+| Build a PDF from pictures | Images to PDF |
+| Get content out | Export pages as images or the text as a text file; select and copy text |
+| Send a smaller file | Reduce file size |
+| Check the details | Document properties, bookmarks and links |
+
+Two of these deserve a note. Reducing file size rebuilds pages as images with a searchable text layer, so forms and links are not kept in that smaller copy; keep the original as well. And on macOS, scan to PDF uses the camera or image import rather than a connected scanner.
+
+## A one-week trial plan
+Rather than judging an alternative from a feature list, use it for a week on your normal work. A simple plan:
+
+1. **Day one.** Install it next to your current tool. Open five PDFs you handled recently and check they look right.
+2. **Day two.** Edit a line of text in a real document, save under a new name and reopen the copy.
+3. **Day three.** Redact a test number, save, then search the saved file for that number. It should not be found.
+4. **Day four.** OCR a scanned page and search inside it.
+5. **Day five.** Fill in a form, sign it from your signatures library, and print the pages you need.
+6. **Days six and seven.** Do whatever else came up in your week, and write down anything you had to switch back to your old tool for.
+
+At the end, that short list tells you whether the alternative is enough on its own, or whether you need to keep a paid suite for one specific job.
+
+## An example: a small office
+A three-person office pays for suite licences mainly to edit invoices, sign letters and scan paperwork. One person tries Gold PDF for a week alongside the suite. Editing prices, signing and scanning to PDF from the office scanner all work. Redaction passes the search test. The one job that sends them back to the suite is sending contracts to clients for signing online, which Gold PDF does not do. The office decides to keep a single licence for that and move everyday editing to the free editor.
+
+## Not only on Windows
+This page is about Windows, but Gold PDF also runs on macOS, Linux and Android, so a team with mixed computers can use the same editor. There is no iPhone version yet. The interface is available in 30 languages, which helps in offices where not everyone works in English.
 
 ## How to try it
 Install, open one real document, edit a line, redact a number, save, then check. The comparison page has more: [Gold PDF vs A](/articles/gold-pdf-vs-a-comparison/) and the landing page [A alternative](/a-alternative/).

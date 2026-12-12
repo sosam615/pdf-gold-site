@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (72)
+## All guides (73)
+### How to OCR a Multi Page PDF
+https://pdf.gold/articles/how-to-ocr-a-multi-page-pdf/
+OCR a long scanned PDF in one pass: check page order and rotation, run recognition on the whole file, then spot-check every page before you rely on it.
+
 ### How to OCR a Photographed Document Page
 https://pdf.gold/articles/how-to-ocr-a-photographed-document-page/
 Turn a phone photo of a page into searchable text: shoot it flat and sharp, make it a PDF, crop and rotate, run OCR, then proofread.
