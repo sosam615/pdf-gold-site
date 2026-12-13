@@ -283,7 +283,7 @@ title: How to Use Your Own API Key With a PDF Editor
 description: Bring your own AI key to a PDF editor: where to get it, how to connect it in Gold PDF, how to test it, and how your key is stored.
 topic: ai
 date: 2026-10-18
-modified: 2026-11-15
+modified: 2026-12-13
 faq: Where is my API key stored? || In a small JSON config file on your PC that you can open and edit from the Gold AI panel.
 faq: Which providers are supported? || Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai and SiliconFlow.
 faq: Who pays for AI usage? || You do, directly with your provider; Gold PDF itself is free.
@@ -340,6 +340,35 @@ An API key works like a password that also spends money, so a few simple habits 
 3. If a provider lets you set a monthly spending limit, set a low one.
 4. If you think the key has leaked, delete it in the provider's console and create a new one. Then paste the new key into Gold AI.
 5. On a shared computer, remember the config file is on that PC, so remove the key from the panel when you finish.
+
+## What stays on your computer and what goes to the provider
+Bringing your own key does not mean your whole PDF travels to an AI company. It helps to know exactly where each piece goes before you press Run.
+
+| Item | Where it goes |
+|---|---|
+| The PDF file itself | Stays on your computer; it is not uploaded |
+| Page images, scans and signatures | Stay on your computer |
+| The document's text lines | Sent to your chosen provider when you press Run |
+| Your instruction ("fix the dates", "summarise page 2") | Sent to your chosen provider with the text |
+| Your API key | Stored in the local config file and sent to the provider to authorise the request |
+| The answer or edited text | Comes back to Gold PDF, where you review it before saving |
+
+Two practical points follow from this. First, if a document contains something the provider should not see at all, such as a client's medical details, do not run AI on it; redact those parts first with Redact (**R**), which rebuilds the affected pages when you save, or simply edit by hand. Second, what the provider does with the text it receives is governed by that provider's own terms, not by Gold PDF. Read their data-use policy, and if they offer a setting that keeps your requests out of model training, consider turning it on.
+
+## A worked example: first-time setup in ten minutes
+A freelance translator wants to use AI to tidy up dates and number formats in a 20-page PDF, but does not want a subscription. Here is how the setup goes.
+
+1. They sign in to a provider's developer console that offers a free tier and create a new key named "Gold PDF", so they can recognise and delete it later.
+2. They copy the key once, straight from the console, without pasting it anywhere else on the way.
+3. In Gold PDF they press **Ctrl+J**, choose that provider in the Gold AI panel, pick a smaller model from the list, paste the key and press **OK**.
+4. They press **Test connection**. The first attempt fails with an unauthorised error; the key was pasted with a trailing space. They paste it again and get a green check with the response time.
+5. They open the PDF, type the instruction "change every date to the format 13 December 2026" and press Run. They read through the result, correct one date the model misread, and save under a new name.
+6. In the provider's console they set a low monthly spending limit, in case the free allowance ever runs out without them noticing.
+
+The whole process took about ten minutes, most of it in the provider's console. The next document takes seconds, because the key is already saved.
+
+## When to switch provider or model
+A key is not a lifetime commitment. It is worth changing when the free allowance keeps running out mid-document, when answers are consistently weaker than you need, or when a provider changes its prices or terms in a way you do not like. Because the key lives in Gold AI rather than inside the editor, switching is a matter of creating a key with another provider, choosing it in the panel and pressing **Test connection** again. Delete the old key in the old provider's console afterwards, so an unused key is not left active.
 
 > **Common mistakes**
 > - Pasting the key into the wrong provider.
