@@ -395,7 +395,7 @@ title: Gold PDF vs A Comparison
 description: Gold PDF vs A: price, editing, redaction, OCR, privacy and limits compared honestly, with dated list prices.
 topic: compare
 date: 2026-10-18
-modified: 2026-11-20
+modified: 2026-12-14
 faq: Is Gold PDF a full replacement for A Pro? || For everyday editing, redaction, OCR, forms, signatures and passwords, often yes; for prepress, accessibility tagging and cloud signing, no.
 faq: How much is A Pro? || About $19.99 a month on an annual plan was commonly listed in October 2026; prices vary, so check A.
 faq: Which one is more private? || Gold PDF is offline by design; A has optional cloud features.
@@ -412,7 +412,7 @@ Gold PDF is free and covers the everyday jobs people use A Pro for; A Pro adds a
 | Forms and signatures | Yes, saved signature library | Yes, plus cloud signing |
 | Passwords | AES-256 | Yes |
 | AI | Optional, your own key | Paid add-on |
-| Platforms | Windows 10/11 | Windows, Mac, mobile, web |
+| Platforms | Windows, macOS, Linux, Android (no iPhone yet) | Windows, Mac, mobile, web |
 | Prepress, accessibility tools | No | Yes |
 
 ## Who should choose which
@@ -440,13 +440,44 @@ Use a copy of a real document with no secrets in it, and keep notes. The test is
 
 **Privacy.** Gold PDF does its work on your computer, and nothing is uploaded unless you choose to use the optional Gold AI with your own key. If your files contain medical, legal or financial details, an offline tool removes a whole category of questions about where a document went. Cloud features in other products can be useful, but they do mean your file travels. Read what each product sends before you use it on confidential material. Our guide to [whether an online PDF editor is safe for confidential documents](/articles/is-online-pdf-editor-safe-for-confidential-documents/) explains what to look for.
 
-**Platforms.** Gold PDF runs on Windows, macOS, Linux and Android. If you work across Mac, phone and browser, or your colleagues do, a cross-platform product removes friction that no feature list shows. This is the clearest reason for many people to choose a paid tool, and it is a fair one.
+**Platforms.** Gold PDF runs on Windows, macOS, Linux and Android. There is no iPhone version yet, and there is no browser version. If you or your colleagues work on iPhones or in a browser, a product that covers those removes friction that no feature list shows. This is the clearest reason for many people to choose a paid tool, and it is a fair one.
 
 **Specialist work.** Accessibility tagging, prepress checks and cloud signing workflows are professional features that Gold PDF does not offer. If a client or a regulation requires them, use a tool that has them.
 
 **Redaction.** For sensitive documents the question is not whether a tool has a redaction button but whether the information is really removed. Gold PDF rebuilds each redacted page when you save. Whatever tool you choose, run the same check on the saved file: search it, copy from it and look at it again. See [how to check if a PDF redaction is secure](/articles/how-to-check-if-a-pdf-redaction-is-secure/).
 
+## Everyday jobs side by side
+Most people do not use most of a professional PDF suite. They open the same handful of tools again and again. The table below lists those everyday jobs and how each is done in Gold PDF, so you can see whether your own routine is covered before you change anything.
+
+| Everyday job | In Gold PDF | Worth checking in your own test |
+|---|---|---|
+| Fix a typo or change a number | Press **E**, click the line, type | Does the font, size and position stay the same? |
+| Remove private details for good | Press **R**, mark the area, save (the page is rebuilt) | Search and copy from the saved file |
+| Make a scan searchable | **Ctrl+Shift+O**, offline; English and Hebrew bundled | Compare names and numbers with the image |
+| Fill a form | Click the fields and type | Does the filled form open correctly elsewhere? |
+| Sign | Draw or import once, reuse from the signature library | Placement and size on the signature line |
+| Protect with a password | AES-256 encryption | Open the file on another device |
+| Print part of a file | **Ctrl+P** with a page range | Page scaling and margins |
+| Mark up | Highlight, underline, strikethrough, sticky notes, stamps | Do others see the notes in their viewer? |
+| Page jobs | Split, extract a range, duplicate, crop, add page numbers or a watermark | Page order and numbering after the change |
+| Smaller file | Reduce file size (pages rebuilt as images with a searchable text layer) | Forms and links are not kept in that copy, so keep the original |
+
+If every row you rely on is covered, the remaining question is about the jobs that are not in the table: accessibility tagging, print production and shared cloud workflows. If you never do those, the subscription is paying for tools you do not use.
+
+## What switching looks like in practice
+Changing PDF editors is less work than it sounds, because PDF is a shared format. Files you created or edited in one program open in the other, and nothing needs to be converted. A sensible switch takes a week or two rather than a weekend.
+
+1. **Install alongside, not instead.** Keep your current tool while you try Gold PDF. There is no account to create, so trying it costs nothing but time.
+2. **Use it for real work for a week.** Open the files you would normally open. Note every task where you reached for the old program and why.
+3. **Rebuild the small things.** Add your signature to the signature library once, and set the interface language if you prefer one of the 30 available.
+4. **Review the list of gaps.** Some gaps turn out to be habits, which go away after a few days. Others are real missing features. Those real gaps decide whether you keep a paid seat.
+5. **Decide on renewal date, not on impulse.** If you are on an annual plan, there is no rush. Make the call before the plan renews, with a week of real use behind you.
+
+Teams can do the same with one or two volunteers first. If they finish a normal week without needing the paid tool, the rest of the team can follow with confidence. If they keep hitting the same gap, keep a small number of paid seats for the people who need that feature and give everyone else the free tool.
+
+One caution applies whichever way you go: when a document is sensitive, check the saved result, not the screen. Redaction, passwords and form data should be tested in the output file before it is shared, and that habit matters more than which editor you use.
+
 ## A simple way to decide
-Start with Gold PDF if you use Windows, mostly edit, redact, sign, fill and password-protect files, and value privacy and zero cost. Use a paid professional tool if you need cross-platform apps, accessibility tagging, print production or team workflows. Many people do both: a free offline tool for the daily jobs, and a paid seat for the rare job that needs it. That is a sensible way to spend money, and it does not require you to pick one product for everything.
+Start with Gold PDF if you work on Windows, macOS, Linux or Android, mostly edit, redact, sign, fill and password-protect files, and value privacy and zero cost. Use a paid professional tool if you need cross-platform apps, accessibility tagging, print production or team workflows. Many people do both: a free offline tool for the daily jobs, and a paid seat for the rare job that needs it. That is a sensible way to spend money, and it does not require you to pick one product for everything.
 
 > Prices and features change; check the vendor's site. Product names are trademarks of their owners; Gold PDF is not affiliated with A.

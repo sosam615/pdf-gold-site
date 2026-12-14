@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (74)
+## All guides (75)
+### How to Fix OCR Mistakes in a PDF
+https://pdf.gold/articles/how-to-fix-ocr-mistakes-in-a-pdf/
+OCR mistakes hide in names, numbers and odd characters. Learn how to find them, correct the text layer, and when it is faster to rescan and run OCR again.
+
 ### How to OCR Handwritten Notes in a PDF
 https://pdf.gold/articles/how-to-ocr-handwritten-notes-in-a-pdf/
 Standard OCR reads print far better than handwriting. Here is how to get the most from scanned handwritten notes and what to do when OCR cannot read them.
