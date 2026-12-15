@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (75)
+## All guides (76)
+### How to OCR a Receipt PDF
+https://pdf.gold/articles/how-to-ocr-a-receipt-pdf/
+Turn a scanned or photographed receipt into searchable PDF text offline. Steps, the mistakes OCR makes on totals and dates, and how to check them.
+
 ### How to Fix OCR Mistakes in a PDF
 https://pdf.gold/articles/how-to-fix-ocr-mistakes-in-a-pdf/
 OCR mistakes hide in names, numbers and odd characters. Learn how to find them, correct the text layer, and when it is faster to rescan and run OCR again.

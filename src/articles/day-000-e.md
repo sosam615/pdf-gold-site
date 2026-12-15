@@ -3,7 +3,7 @@ title: Is Online PDF Editor Safe for Confidential Documents
 description: Is it safe to edit confidential PDFs on a website? What gets uploaded, what can go wrong, and safer offline options for private files.
 topic: compare
 date: 2026-10-18
-modified: 2026-11-16
+modified: 2026-12-15
 faq: Is an online PDF editor safe for contracts? || It depends on the provider's retention, encryption and policies; uploading always adds a third party. For highly confidential files an offline editor avoids the risk.
 faq: What should I check on an online tool? || Retention period, encryption, where files are stored, whether files are used for training, and who can access them.
 faq: What is the safest alternative? || Edit locally with an offline tool such as Gold PDF so the file never leaves your computer.
@@ -72,6 +72,37 @@ With an offline editor the sequence is short. Open the letter in Gold PDF, press
 
 ### A quick rule of thumb for deciding
 Ask what would happen if the file turned up somewhere you did not intend. A flyer or a menu: nothing. A signed contract, a payslip or a medical letter: possible fraud, embarrassment or a breach of someone else's trust. The higher the cost, the more reason to use a tool that never receives the file in the first place. Convenience matters for ordinary documents, but it is a poor reason to upload anything with an ID number in it.
+
+## Offline is safer, but check that it really is offline
+Claiming that a tool works offline is easy; confirming it takes two minutes. Before you trust any editor with a confidential file, test it yourself.
+
+1. Disconnect from the network: turn off Wi-Fi or unplug the cable.
+2. Open the confidential file in the editor.
+3. Do the job you need: edit a line, redact a number, run OCR, save a copy.
+4. Reopen the saved file and check the result.
+
+If every step works with the network off, the file cannot have been sent anywhere during that work. If a feature stops working, the tool depends on a server for it, and you should assume that feature uploads your document.
+
+| Feature | Works with the network off in Gold PDF? | Notes |
+|---|---|---|
+| Edit text (E) | Yes | Done on your device |
+| Redact (R) | Yes | The page is rebuilt on save, so the covered text is removed |
+| OCR (Ctrl+Shift+O) | Yes | English and Hebrew are bundled |
+| Signatures, forms, password protection | Yes | AES-256 passwords are applied locally |
+| Gold AI | No | Needs internet and your own key; it sends the document text to the provider you choose, only when you press Run |
+
+The last row is the honest exception. An AI assistant has to send text somewhere, so keep that feature for documents you are comfortable sharing with that provider, and leave it alone for the confidential ones.
+
+### Protect the copy on your own computer too
+Keeping a file local removes the upload risk, not every risk. A confidential PDF can still leak from your own machine, so a few cheap habits are worth adding:
+
+- **Work on a copy** and keep the original in a folder only you can reach.
+- **Name files sensibly and clean up.** Delete the draft versions you no longer need once the final copy is saved.
+- **Password protect before you email.** A file sent without a password can be read by anyone who sees the message.
+- **Use a screen lock** and keep your system updated, so a lost or shared laptop is not an open door.
+- **Share through a channel you trust** and tell the recipient what to do with the file afterwards.
+
+None of this is complicated, and it moves the control back to you. The point of choosing an offline editor is not that the internet is dangerous. It is that the fewer places a confidential document exists, the fewer places it can be lost.
 
 ## Safer habits
 - Use offline tools for confidential files.
