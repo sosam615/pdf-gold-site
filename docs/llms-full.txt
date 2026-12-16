@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (76)
+## All guides (77)
+### How to OCR a Scanned Contract Before Editing
+https://pdf.gold/articles/how-to-ocr-a-scanned-contract-before-editing/
+Run OCR on a scanned contract before you change anything. Steps to check names, dates and amounts, then edit safely and offline with Gold PDF.
+
 ### How to OCR a Receipt PDF
 https://pdf.gold/articles/how-to-ocr-a-receipt-pdf/
 Turn a scanned or photographed receipt into searchable PDF text offline. Steps, the mistakes OCR makes on totals and dates, and how to check them.

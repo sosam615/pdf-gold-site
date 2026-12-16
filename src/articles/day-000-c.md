@@ -169,7 +169,7 @@ title: How to Sign a PDF Without Printing
 description: Sign a PDF on screen without printing or scanning: draw or import a signature, place it and save. Free on Windows with Gold PDF.
 topic: forms
 date: 2026-10-18
-modified: 2026-11-21
+modified: 2026-12-16
 faq: Can I sign a PDF without printing it? || Yes. Draw or import a signature image and place it on the page.
 faq: Is that a legally binding signature? || Rules vary by country and document type; many agreements accept simple electronic signatures, but some need qualified signatures. Check the requirements.
 faq: Can I reuse my signature? || Yes. Gold PDF saves signatures in a library for reuse.
@@ -246,6 +246,32 @@ A pasted signature image is a simple electronic signature. Many contracts accept
 > - Signing outside the signature line.
 > - Importing a photo with a coloured background.
 > - Sending an unprotected signed contract.
+
+## Signing a scanned or photographed document
+Sometimes the document you receive is not a real PDF form but a photo or scan of a paper page. You can still sign it, with one extra decision to make. If you only need to place your signature on the line, you do not need text recognition at all: click your saved signature and click the signature line, exactly as on any other page. A scan is a picture, and a signature placed on top of it looks the same as on a born-digital file.
+
+If you also need to type a date or a name beside the line, press **T** and click next to the word "Date". The Text tool adds new text on top of the page and does not depend on the page having a text layer. Zoom in first, because scanned pages are often slightly tilted, and a typed date that sits level on a tilted line looks careless. Rotate the page or nudge the text until it follows the printed baseline.
+
+Run OCR (Ctrl+Shift+O) only when you need to search the page or copy words from it, for example to find every place that asks for a signature in a long scan. See [how to OCR a scanned PDF for free](/articles/how-to-ocr-a-scanned-pdf-for-free/) for the steps. OCR adds an invisible text layer and does not change how the page looks.
+
+## What a placed signature is, and what it is not
+It helps to be clear about what you are producing. A signature placed with Gold PDF is an image of your handwriting on the page. That is a simple electronic signature, and many everyday agreements accept it: rental forms, school permission slips, delivery notes, simple service agreements. It is not a certified digital signature, which uses a certificate to prove who signed and whether the file changed afterwards. Some documents, such as certain government filings, notarised papers or financial contracts, require a qualified signature, or a wet signature on paper. When in doubt, ask the person who sent you the document which kind they accept before you sign.
+
+| Situation | Is an image signature usually enough? |
+|---|---|
+| Permission slip, delivery note, simple form | Often yes |
+| Rental or service agreement between two people | Often yes, if both sides agree to sign electronically |
+| Document that names a notary or a government office | Check the requirement first |
+| Anything that says "original ink signature" | No, print and sign on paper |
+
+Keeping a short record helps in any dispute: save the signed file, the email that carried it and the date you sent it. If the other side later asks which version you signed, you can show it. Nothing here replaces legal advice, and Gold PDF does not verify a signer's identity or lock the page against later changes; a password only controls who can open the file.
+
+## A short checklist for the signer
+1. Read every page before you sign, including the pages after the signature line.
+2. Fill typed fields first, then place the signature, then initials, then the date.
+3. Save as a new file name that shows it is signed.
+4. Reopen the saved file and zoom through each page.
+5. Send the signed copy, and keep your own unsigned copy and the sent copy together.
 
 Next: [how to save a signature for reuse in PDFs](/articles/how-to-save-a-signature-for-reuse-in-pdfs/).
 =====
