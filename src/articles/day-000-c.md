@@ -89,7 +89,7 @@ title: How to Fill Out a PDF Form for Free
 description: Fill out a PDF form for free on Windows: text boxes, check boxes and drop-downs, then sign and save. Offline, no account, no need to print.
 topic: forms
 date: 2026-10-18
-modified: 2026-11-18
+modified: 2026-12-17
 faq: How do I know a PDF is fillable? || Gold PDF highlights the fields softly in blue when you open the file.
 faq: What if the form is not fillable? || Use the Text tool (T) to type anywhere on the page.
 faq: Are my entries saved in the file? || Yes. Values are saved as real form data when you save.
@@ -155,6 +155,31 @@ Before you sign, zoom to 150% and check that each answer sits on its line rather
 ## Saving, reopening and sending
 After you save, close the form and open the saved copy once. Check that every answer is still there, that ticked boxes are still ticked, and that your signature appears in the right place. This takes a few seconds and catches the most common problem: closing without saving, or sending the blank original instead of the filled copy. When you attach the file to an email, attach the copy with the new name, not the one you downloaded.
 
+## Filling forms on a laptop, a Mac or a phone
+Gold PDF runs on Windows, macOS, Linux and Android, and the steps are the same on each: open the form, click a field, type, and save. There is no iPhone version yet. On an Android phone, tap a highlighted field to bring up the keyboard, and zoom in with two fingers before you tap small check boxes, because a fingertip covers more than one box on a dense page. Long answers are easier to type on a computer, so if a form has several pages of text fields, it is worth moving it to a laptop and only signing on the phone if that suits you.
+
+If you start a form on one device and finish it on another, save it each time and copy the saved file, not the one still sitting in your downloads folder. Every device reads the same form data, so the answers travel with the file.
+
+## Common problems and quick fixes
+Most trouble with forms comes down to a handful of situations. This table lists the ones that come up most often and what to try first.
+
+| Problem | Likely cause | What to try |
+|---|---|---|
+| Clicking a field does nothing | The PDF is a flat page or a scan, not a fillable form | Use the Text tool (**T**) and type where the answer belongs |
+| Typed answers disappear after reopening | The file was closed without saving, or a different copy was opened | Save with Ctrl+S, then open the saved copy by name |
+| Tab jumps to a field on another page | The form's tab order was set that way by its author | Click the next field directly |
+| A field shows only part of your answer | The box is smaller than the text | Shorten the wording, or use an attachment page |
+| Letters in your language look wrong | The field's font does not include that script | Try typing the answer with the Text tool instead |
+| The recipient sees empty fields | They received the original download, not your filled copy | Attach the file you saved under a new name |
+
+If a form behaves strangely in every tool you try, the problem may be the form itself. Ask the sender for a fresh copy or for a version that is not protected against changes.
+
+## When the form must be printed after all
+Some offices still want a paper copy. You can fill the form on screen first, so your answers are typed and easy to read, and then print it. Press **Ctrl+P** and choose a page range if only some pages need to go on paper, for example the signature page. Before printing, zoom out and check each page once more, because a printed form cannot be corrected without starting again. Keep the filled PDF as your record, so you can print another copy if the first one gets lost.
+
+> **A tip for forms you fill every year**
+> Tax forms, school forms and membership renewals often come back with the same questions. Save a copy of last year's filled form in a safe folder. Next time, open the new blank form next to the old one and copy your answers across, checking anything that may have changed, such as an address or a phone number.
+
 ## Keep your data safe
 Forms contain personal data. Fill them offline, save to a safe place and password protect the file before emailing: [how to password protect a PDF for free](/articles/how-to-password-protect-a-pdf-for-free/).
 
@@ -162,6 +187,7 @@ Forms contain personal data. Fill them offline, save to a safe place and passwor
 > - Printing to paper to fill a form that is already fillable.
 > - Forgetting to save before closing.
 > - Emailing a filled form without protection.
+> - Sending the blank download instead of the copy you filled and saved.
 
 Overview: [Fill a PDF form](/fill-pdf-form/).
 =====
