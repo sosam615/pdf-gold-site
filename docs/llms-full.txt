@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (78)
+## All guides (79)
+### How to Extract Text From an Image PDF
+https://pdf.gold/articles/how-to-extract-text-from-an-image-pdf/
+An image PDF holds pictures of pages, not text. Run OCR to add a text layer, then copy or export the words. Steps, checks and common mistakes.
+
 ### What Is OCR and How Does It Work in PDFs
 https://pdf.gold/articles/what-is-ocr-and-how-does-it-work-in-pdfs/
 OCR turns pictures of text into real, searchable text. Learn how OCR works inside a PDF, what the hidden text layer is, and where it goes wrong.

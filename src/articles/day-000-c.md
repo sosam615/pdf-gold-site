@@ -305,7 +305,7 @@ title: How to Save a Signature for Reuse in PDFs
 description: Save your signature once and reuse it in any PDF. Draw or import it, keep it in a library, and place it in seconds with Gold PDF.
 topic: forms
 date: 2026-10-18
-modified: 2026-11-19
+modified: 2026-12-18
 faq: Where is my saved signature stored? || In Gold PDF's local storage on your computer; it is not uploaded.
 faq: Can I keep several signatures? || Yes. The library holds as many as you like, and each can be deleted.
 faq: Can I import a signature from a photo? || Yes, import a PNG or JPG; a transparent PNG looks best.
@@ -383,6 +383,38 @@ Zoom in to 150% for the final check. Make sure no stroke is cut off by the edge 
 
 ## Keeping your signature safe
 A saved signature is convenient, and for exactly that reason you should treat it carefully. Anyone who can open the app on your account can place it on a page. Do not leave the library on a shared or work computer, delete entries you no longer use, and never send the image of your signature on its own by email. If you ever suspect it has been copied, there is nothing to revoke: delete it from your library, and consider changing the way you sign important documents.
+
+## Using the same signature on more than one device
+Gold PDF runs on Windows, macOS, Linux and Android, and many people use it on a laptop and a phone. The signature library is stored locally on each device, so a signature saved on your laptop does not appear on your phone by itself. That is part of the privacy design: nothing is synced through a server.
+
+The simplest way to have the same signature everywhere is to keep one clean master image:
+
+1. Prepare a transparent PNG of your signature once, using the steps in the worked example above.
+2. Keep that file somewhere private that you control, such as an encrypted folder or a password-protected archive.
+3. On each device, open **Signatures**, choose **Import image**, select the file and press **Save signature**.
+4. Test it on a blank page on each device, since screen sizes differ and the default placement size may look different.
+
+If you only ever sign on a phone, drawing directly on the touchscreen with a finger or stylus often looks more natural than a mouse drawing on a laptop. In that case, draw it on the phone, save it there, and treat the phone as the device you sign on.
+
+## A worked example: initialling and signing a twelve-page agreement
+Long agreements are where a saved library saves the most time, and also where mistakes creep in. Here is a calm way through one:
+
+1. Open the agreement and **Save as** a new copy straight away, for example with "signed" and the date in the name.
+2. Fill in any form fields first: names, dates, addresses. Signatures go on last, so you are not moving fields around them.
+3. Pick your **Initials** entry and place it in the same corner of every page that asks for it. Work through the pages in order, and keep the size consistent.
+4. On the final page, switch to your **Full signature** entry, place it on the signature line and resize it to sit just above the printed name.
+5. Scroll through all twelve pages at normal zoom and count the initials. A missed page is the most common reason an agreement comes back.
+6. Save, and only then add a password if the recipient expects one.
+
+| Check | Why it matters |
+|---|---|
+| Every page that asks for initials has them | Missing initials can delay or void the paperwork |
+| Full signature on the last page, not initials | Easy to mix up when the cards look similar |
+| Nothing covers printed text | A signature over a clause can make it unreadable |
+| The unsigned original still exists | You may need a clean copy if something changes |
+
+## When a stamp or typed name is better than a signature
+Not every document needs your handwriting. Some businesses expect a company stamp, and some forms only ask for a typed name. A saved image of a stamp works the same way as a signature in the library, so you can keep a stamp entry next to your personal ones, and Gold PDF also has built-in stamps for marks such as approved or draft. A typed name is simply text added to the page. Use whichever the recipient asked for. If they did not say, a clear signature image on the right line is usually what people expect for an everyday form.
 
 > **Common mistakes**
 > - Saving a signature with a white box around it.
