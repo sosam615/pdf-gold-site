@@ -105,7 +105,7 @@ title: Best Free PDF Editor With OCR
 description: Which free PDF editors include OCR? What to check — offline, languages, accuracy, editing after OCR — and how Gold PDF handles scans.
 topic: compare
 date: 2026-10-18
-modified: 2026-12-05
+modified: 2026-12-19
 faq: Is there a free PDF editor with built-in OCR? || Yes. Gold PDF includes OCR that runs on your computer, with English and Hebrew offline and more languages on demand.
 faq: Do online OCR sites keep my file? || Policies differ; uploading means trusting a third party. Local OCR avoids that.
 faq: Can I edit text after OCR? || Yes, recognised lines can be edited with Edit text.
@@ -175,6 +175,44 @@ Write the results down for each tool. A tool that scores well on your hardest pa
 "Supports 100 languages" means little if your language is one that needs a separate download, an internet connection or a paid plan. Check three things: whether your language is included from the start, whether it works offline, and whether right-to-left text pastes correctly into the programs you use. In Gold PDF, English and Hebrew are bundled; other languages may need a one-time model download and then also work offline. For a focused walkthrough of right-to-left recognition, see [how to OCR a Hebrew PDF](/articles/how-to-ocr-a-hebrew-pdf/).
 
 For a step-by-step walkthrough without uploading anything, see [how to OCR a PDF offline without uploading](/articles/how-to-ocr-a-pdf-offline-without-uploading/).
+
+## Which OCR features matter for your kind of scan
+The best tool depends on what you scan. Someone with a drawer of old letters needs something different from someone who handles invoices every day. Find your row first, then judge the candidates on that column only.
+
+| What you scan | The feature that matters most | What to test |
+|---|---|---|
+| Typed letters and contracts | Editing and searching after OCR | Fix one word and save |
+| Invoices and receipts | Accuracy on digits | Compare every amount on one page |
+| Long reports and books | Recognising all pages in one run | Try a file of 30 pages or more |
+| Confidential files | Local recognition and real redaction | Disconnect from the internet and try again |
+| Documents in other scripts | A model for that language | Search for a word in that script |
+| Phone photos of pages | Tolerance for shadows and tilt | Use a photo you took yourself |
+
+The language row deserves extra care, because each script has its own weak points. Japanese, for example, mixes three scripts on one line and is sometimes printed vertically. Our guide to [OCR for a Japanese PDF document](/articles/how-to-ocr-a-japanese-pdf-document/) shows what to check there.
+
+## An editor with OCR or a separate converter?
+Some people do not need an editor at all. A converter takes a scan and gives you a text or word processor file, and that is enough when you only want the words. An editor keeps the PDF as a PDF and adds the recognised text to it.
+
+Choose a **converter** when you plan to rewrite the document from scratch, when the original look does not matter, or when the text is going into another program anyway.
+
+Choose an **editor with OCR** in these cases:
+
+- The page must keep its stamps, signatures and letterhead.
+- You want to find the file again later by searching for words inside it.
+- You need to correct, sign or redact something on the same page.
+- Other people expect to receive a PDF.
+
+Many people start with a converter and discover that the layout has shifted and the signature block is gone. If the document is a record of something, keep it as a PDF.
+
+## When a free OCR editor is not enough
+Free tools cover most home and small office work, but not everything. It is better to know the limits before you start a large job.
+
+- **Very large archives.** Thousands of files call for software that processes whole folders without supervision. Opening files one at a time in an editor would take too long.
+- **Handwriting.** General OCR is built for print. Joined handwriting usually has to be typed by a person.
+- **Tables that must become spreadsheets.** Recognised text gives you the figures, but not a finished sheet with cells and formulas.
+- **Text that must be exact.** For medical, legal or financial figures, plan time for a person to compare the result with the scan, whichever tool you use.
+
+For everything else, start with one real document today. If the tool finds your words, lets you fix a mistake and saves a clean copy, you have probably found your editor.
 
 > **Common mistakes**
 > - Judging accuracy from a blurry phone photo.

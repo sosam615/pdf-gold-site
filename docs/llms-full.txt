@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (79)
+## All guides (80)
+### How to OCR a Japanese PDF Document
+https://pdf.gold/articles/how-to-ocr-a-japanese-pdf-document/
+OCR a scanned Japanese PDF on your own computer: kanji, kana, furigana, vertical text, full-width digits, era dates, and how to check the result.
+
 ### How to Extract Text From an Image PDF
 https://pdf.gold/articles/how-to-extract-text-from-an-image-pdf/
 An image PDF holds pictures of pages, not text. Run OCR to add a text layer, then copy or export the words. Steps, checks and common mistakes.
