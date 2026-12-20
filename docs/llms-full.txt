@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (80)
+## All guides (81)
+### How to Fill a PDF Form Without A
+https://pdf.gold/articles/how-to-fill-a-pdf-form-without-a/
+Fill a PDF form without A: type in the fields, handle flat forms and "please wait" files, sign, save and check it. Free, offline and no account.
+
 ### How to OCR a Japanese PDF Document
 https://pdf.gold/articles/how-to-ocr-a-japanese-pdf-document/
 OCR a scanned Japanese PDF on your own computer: kanji, kana, furigana, vertical text, full-width digits, era dates, and how to check the result.

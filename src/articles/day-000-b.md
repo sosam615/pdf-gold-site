@@ -313,7 +313,7 @@ title: How to Edit a PDF Without A
 description: Edit a PDF without A: change text, add notes, redact, OCR and sign — free on Windows, offline, with Gold PDF as an alternative.
 topic: editing
 date: 2026-10-18
-modified: 2026-11-29
+modified: 2026-12-20
 faq: Can I edit a PDF without A? || Yes. Several editors do it; Gold PDF is a free Windows option that edits text, redacts, runs OCR and signs.
 faq: Do I need a subscription? || Not for Gold PDF, which is free with no account or watermark.
 faq: What can free editors usually not do? || Many free editors lack real text editing, true redaction or offline OCR; check each feature before choosing.
@@ -390,6 +390,39 @@ Many people only need to tidy up pages. In Gold PDF you can drag thumbnails into
 
 ## Offline versus online editors
 A browser-based editor is quick for a one-off, but your file travels to a server you do not control. An installed editor such as Gold PDF opens the file from your disk and saves it back there, with no connection needed, which is the safer pattern for anything confidential. The tradeoff is that you must install it. Whichever route you pick, keep the original, work on a copy and open the saved result once before you send it. More on the privacy side in [is an online PDF editor safe for confidential documents](/articles/is-online-pdf-editor-safe-for-confidential-documents/).
+
+## Which kind of change are you making?
+"Editing a PDF" covers several different jobs, and picking the right tool for each one avoids most frustration. Decide which of these you need before you click anything.
+
+| You want to | Use | What happens to the page |
+|---|---|---|
+| Correct words that are already there | Edit text (E) | The existing line is changed |
+| Write something in an empty space | Text tool (T) | New text is added on top of the page |
+| Point something out to a colleague | Highlight or a sticky note | The original wording stays as it was |
+| Complete a form | Click the blue fields | Answers are stored in the form fields |
+| Cover a stain or a stray mark | Whiteout | The mark is covered, not removed |
+| Remove private information | Redact (R) | The page is rebuilt without it |
+
+The last two rows look alike on screen, but they are not the same. Whiteout is cosmetic, so never use it for a name, a salary or an ID number. If forms are your main reason for needing an editor, there is a separate guide on [how to fill a PDF form without A](/articles/how-to-fill-a-pdf-form-without-a/).
+
+## A worked example: updating a one-page price list
+A small bakery has its price list as a PDF, and the original document is lost. Two prices have changed, one product is gone and the phone number is new.
+
+The owner opens the file and uses Save as to create "prices-january.pdf". They press **E**, click the first price and change 4.50 to 4.80, then do the same with the second price. Both new numbers have the same number of digits as the old ones, so the column still lines up.
+
+For the discontinued product, they click its line with Edit text and delete the words. This leaves a gap, because a PDF does not pull the lines below it upwards as a word processor would. The owner fills the gap by typing a new product there. The phone number at the bottom is changed in the same way.
+
+Finally they save, reopen the file and print one copy. The whole job stays inside one program, and the old price list is still there if a customer asks about it.
+
+## When editing the PDF is the wrong approach
+Sometimes the best advice is not to edit the PDF at all. Consider another route in these cases:
+
+- **You have the original document.** If the Word file or spreadsheet still exists, change it there and export a new PDF. The text will flow properly and the layout will stay even.
+- **You need to rewrite whole paragraphs.** PDF pages have fixed positions. Replacing a word is easy, but adding five sentences in the middle of a full page is not.
+- **The document is already signed.** Changing a signed agreement can make it invalid or cause a dispute. Ask the other side for a new version or write an amendment.
+- **The file belongs to someone else.** Add comments and let the owner make the changes, so there is only one official version.
+
+For small corrections to a file whose source is gone, editing the PDF directly is usually the quickest way.
 
 > **Common mistakes**
 > - Picking an online editor for confidential files.
