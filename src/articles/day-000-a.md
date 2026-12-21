@@ -308,7 +308,7 @@ title: How to Redact a PDF for Free on Windows
 description: Redact a PDF for free on Windows with a tool that truly removes the text. Offline, no account, no watermark — step by step with Gold PDF.
 topic: redaction
 date: 2026-10-18
-modified: 2026-11-23
+modified: 2026-12-21
 faq: Is there a free PDF redaction tool for Windows? || Yes. Gold PDF is free, works offline and removes redacted content from the file when you save.
 faq: Do I need an account? || No account, no upload and no watermark.
 faq: Can I redact without A? || Yes. Gold PDF covers the common redaction workflow without A.
@@ -386,6 +386,31 @@ Anything with a "no" in the last column is not ready to send. Scanned files need
 Sometimes the search finds fewer hits than you can see on the page. This usually means the text is part of an image, such as a logo, a stamp or a photographed signature, and not real text. The search cannot find it, but the reader can, so mark it by eye. It can also mean the characters are separated, for example by spaces or line breaks. Searching for just a short piece of the value will usually find them.
 
 If a search finds a hit and you cannot see it, the text may be tiny, white or outside the visible page. Mark the page area anyway. After saving, the rebuilt page should no longer contain it, and the follow-up search will confirm that.
+
+## Redacting on a work laptop or a shared Windows PC
+Many people need to redact a file on a computer they do not fully control: an office laptop, a library PC or a family computer that several people use. A few habits keep the private version of the file from lingering where others can find it.
+
+- **Install without admin rights.** The Gold PDF installer does not need administrator rights, so you can usually install it on a managed laptop without asking IT. If your workplace has rules about installing software, follow them first.
+- **Work outside synced folders.** Folders that sync to a cloud drive upload every saved version, including the unredacted one. Copy the file to a local folder that does not sync, redact it there and move only the finished copy.
+- **Watch the Downloads folder.** Email attachments often land in Downloads and stay there. Once the redacted copy is sent, delete the original download if you no longer need it, and empty the Recycle Bin.
+- **Close the file when you finish.** On a shared PC, the next person could open the editor and see the last document. Close it and, if needed, sign out of Windows.
+- **Do not print to test.** Printing an unredacted page on a shared printer leaves a paper copy in the tray. Test by searching the saved file instead.
+
+## Which redaction job needs which Windows tool?
+Not every privacy task on Windows is a redaction. Choosing the right tool first saves time and avoids a false sense of safety.
+
+| Job | Right tool in Gold PDF | What it does |
+|---|---|---|
+| Hide a name, number or address on a page | Redact (**R**), then save | Removes the text and pixels under the box when the page is rebuilt |
+| Tidy a small typo or blank out a printed label | Whiteout | Only covers what is underneath; nothing is removed |
+| Stop strangers from opening the whole file | Password (AES-256) | Encrypts the file; anyone with the password sees everything |
+| Find text on a scanned page before redacting | OCR (**Ctrl+Shift+O**) | Adds a searchable text layer so Ctrl+F can find each item |
+| Send a smaller file after redacting | Reduce file size | Rebuilds pages as images with a searchable text layer; forms and links are not kept in that copy |
+
+The most common error is reaching for Whiteout because it looks the same as a redaction box on screen. It is meant for cosmetic edits, not for secrets. If a detail must not be recoverable, use **R**. A password is a separate layer of protection: it decides who can open the file, while redaction decides what is left inside it. For sensitive documents you may want both, in that order.
+
+## What Gold PDF does and does not do for redaction
+Gold PDF is free and runs offline on Windows, macOS, Linux and Android; there is no iPhone version yet. Its Redact tool rebuilds the marked pages when you save, so the covered text and image pixels are gone from the saved copy, and it removes document metadata on save. It does not decide what is sensitive for you, does not find every form of a name by itself, and cannot remove text you did not mark. It also does not keep a legal log of what was redacted, so if you need a record for a court or an information request, write the list yourself as you work.
 
 > **Common mistakes**
 > - Redacting on the first page only.

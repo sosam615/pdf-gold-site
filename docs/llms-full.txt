@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (81)
+## All guides (82)
+### How to Add a Signature to a PDF on Windows
+https://pdf.gold/articles/how-to-add-a-signature-to-a-pdf-on-windows/
+Add a signature to a PDF on Windows: draw it with a mouse, pen or touchpad, or import a photo, place it on the line and save. Free and offline.
+
 ### How to Fill a PDF Form Without A
 https://pdf.gold/articles/how-to-fill-a-pdf-form-without-a/
 Fill a PDF form without A: type in the fields, handle flat forms and "please wait" files, sign, save and check it. Free, offline and no account.
