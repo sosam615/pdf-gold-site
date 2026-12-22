@@ -229,7 +229,7 @@ title: Best Free PDF Editor Without Watermark
 description: Many free PDF editors stamp a watermark on your file. How to find one that does not, and what Gold PDF includes for free on Windows.
 topic: compare
 date: 2026-10-18
-modified: 2026-12-07
+modified: 2026-12-22
 faq: Why do free PDF editors add watermarks? || Watermarks push users to a paid plan; they appear on exported or saved files.
 faq: Does Gold PDF add a watermark? || No. Gold PDF is free with no watermark, page limit or trial period.
 faq: How can I test for a watermark? || Edit a sample file, save it and open the result before using the tool on something important.
@@ -307,6 +307,35 @@ A watermark you add on purpose is useful. It tells the reader how a copy should 
 In Gold PDF the watermark tool lets you type your own text, pick a colour and opacity, place it diagonally or flat, and choose which pages receive it. Keep the opacity low enough that the page underneath stays readable, and save the result as a new file so you also keep a clean copy.
 
 Treat a watermark as a label, not a lock. It discourages casual reuse, but a determined person may be able to remove or work around it. It does not hide anything either: for private numbers or names, use redaction, and to control who can open the file, add a password.
+
+## Clean output means more than "no stamp"
+A file can be free of any visible mark and still come back worse than it went in. When you test an editor, compare the saved copy with the original on these points as well:
+
+| What can change | Why it happens | How to check |
+|---|---|---|
+| Fonts | The tool swaps a font it does not have for a similar one | Zoom in on edited lines and on untouched ones; letter shapes and spacing should match |
+| Searchable text | The page is saved as a picture instead of text | Press Ctrl+F and search for a word on every page |
+| Form fields | Fields are flattened into plain drawings | Click a field in the saved copy; it should still take a cursor |
+| Links and bookmarks | They are dropped when pages are rebuilt | Click a link and open the bookmarks panel |
+| File size | Images are recompressed, or the whole file is rasterised | Compare the size in your file manager; a big jump either way needs a closer look |
+| Page size and orientation | Pages are refitted to a default paper size | Check document properties and print preview |
+
+None of these are watermarks, but each one can matter more than a small logo in a footer. A contract that has lost its searchable text is harder to review, and a form that has lost its fields cannot be filled by the next person.
+
+Some changes are expected and fine when you ask for them. In Gold PDF, for example, **Reduce file size** rebuilds pages as images with a searchable text layer, so that smaller copy keeps the words searchable but does not keep form fields or links. Redaction rebuilds only the pages that contain redactions, so untouched pages, including live form fields, stay as they were. The point is to know what a tool does to the file, and to see that it only happens when you choose it.
+
+## Example: testing an editor on a real-world job
+Say you need to correct a date in a three-page rental agreement, sign it and send it back. A sensible test, using a copy and not the original, looks like this:
+
+1. Open the copy and change the date on page 1 with the editor's text tool. In Gold PDF that is **Edit text (E)**.
+2. Place your signature on page 3, the last page, where trial limits often begin.
+3. Save the result under a new name, for example `lease-signed-test.pdf`.
+4. Open the saved file in a different PDF viewer and scroll through all three pages, checking the margins and the footer.
+5. Search for a word on page 2 to make sure the text is still text.
+6. Zoom to 300% on the signature and on the edited date. Both should be sharp, and the new date should sit on the same line as the words around it.
+7. Open the document properties and read the Producer field, which is where some tools leave their name.
+
+If all seven checks pass, the tool is fit for the real document. Delete the test copy, repeat the steps on the original, and keep the unsigned version too, in case anything needs to change later.
 
 ## Questions to ask before choosing an editor
 - Does saving, printing and exporting all give a clean page?

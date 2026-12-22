@@ -29,6 +29,7 @@
 - [Unlock PDF](https://pdf.gold/tools/unlock-pdf/): Remove the open-password from your own PDF so it opens without asking. Free, private, runs in your browser.
 
 ## Guides
+- [How to Make a PDF Form Fillable](https://pdf.gold/articles/how-to-make-a-pdf-form-fillable/): Make a PDF form fillable by adding real form fields with a form builder, or type straight onto a flat form for free. What works and what to avoid.
 - [How to Add a Signature to a PDF on Windows](https://pdf.gold/articles/how-to-add-a-signature-to-a-pdf-on-windows/): Add a signature to a PDF on Windows: draw it with a mouse, pen or touchpad, or import a photo, place it on the line and save. Free and offline.
 - [How to Fill a PDF Form Without A](https://pdf.gold/articles/how-to-fill-a-pdf-form-without-a/): Fill a PDF form without A: type in the fields, handle flat forms and "please wait" files, sign, save and check it. Free, offline and no account.
 - [How to OCR a Japanese PDF Document](https://pdf.gold/articles/how-to-ocr-a-japanese-pdf-document/): OCR a scanned Japanese PDF on your own computer: kanji, kana, furigana, vertical text, full-width digits, era dates, and how to check the result.
@@ -68,7 +69,6 @@
 - [How to Change a Date in a PDF](https://pdf.gold/articles/how-to-change-a-date-in-a-pdf/): Change a wrong date in a PDF, such as an invoice, contract or certificate, without the source file. Free and offline on Windows with Gold PDF.
 - [How to Correct a Typo in a PDF](https://pdf.gold/articles/how-to-correct-a-typo-in-a-pdf/): Fix a spelling mistake, wrong digit or misspelled name in a PDF without the original Word file. Free and offline on Windows with Gold PDF.
 - [How to Redact Text in a PDF on a Laptop Offline](https://pdf.gold/articles/how-to-redact-text-in-a-pdf-on-a-laptop-offline/): Redact text in a PDF on a Windows laptop with no internet. Mark the words, save, and the content is removed for good. Free, offline, no account.
-- [Why Redacted PDFs Leak Information and How to Prevent It](https://pdf.gold/articles/why-redacted-pdfs-leak-information-and-how-to-prevent-it/): Redacted PDFs leak through covering shapes, text layers, metadata, old versions and attachments. Learn why it happens and how to stop it before sharing.
 
 ## Localized home pages
 - [English](https://pdf.gold/)
