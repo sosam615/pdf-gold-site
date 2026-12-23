@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (83)
+## All guides (84)
+### How to Fill a Non-Fillable PDF Form
+https://pdf.gold/articles/how-to-fill-a-non-fillable-pdf-form/
+Fill a non-fillable PDF form by typing straight onto the page. Line up answers, tick boxes, handle one-letter squares, sign and save, all offline.
+
 ### How to Make a PDF Form Fillable
 https://pdf.gold/articles/how-to-make-a-pdf-form-fillable/
 Make a PDF form fillable by adding real form fields with a form builder, or type straight onto a flat form for free. What works and what to avoid.

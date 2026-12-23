@@ -218,7 +218,7 @@ title: How to Edit a PDF Using AI
 description: Edit a PDF with AI by describing the change. Gold PDF proposes line-by-line edits with your own API key and applies only what you approve.
 topic: ai
 date: 2026-10-18
-modified: 2026-12-11
+modified: 2026-12-23
 faq: Can AI edit a PDF? || Yes. Gold AI reads the document's text lines, proposes changes from your instruction and lets you approve each one before applying.
 faq: Which AI providers work? || Google Gemini, Claude, OpenAI, OpenRouter, Groq, Mistral and others, using your own API key.
 faq: Is my document uploaded? || Only the text lines and your instruction go to the provider you choose, and only when you press Run.
@@ -288,6 +288,37 @@ Reviewing is the part of AI editing that protects you, so give it a fixed routin
 After applying, read the changed pages as a reader would, not only as a list of lines. A sentence can run across two or three lines, and a change to one of them may no longer join smoothly with the next. Zoom in on those spots and adjust them with Edit text.
 
 Then search for the old wording. If you replaced a company name, search for the old name and for any short form of it. A name that is split across two lines, hyphenated at a line end or part of a picture such as a logo may be left behind. Pictures are not text lines, so Gold AI does not change wording inside them.
+
+## Ready-made instructions for common PDF edits
+A good instruction names the change, the place and the limits. These patterns cover the jobs people most often bring to an AI editor. Swap in your own words and keep the limits.
+
+| Job | Instruction to type | What to check in the list |
+|---|---|---|
+| New contact person | "Replace Dana Reed with Sam Cole everywhere. Do not change email addresses." | Initials, short forms and greetings such as "Dear Dana" |
+| New year in a policy | "Change 2026 to 2027 only where it is part of a date." | Reference numbers that contain 2026 |
+| British to American spelling | "Use American spelling. Do not change names, quotations or addresses." | Company names and street names |
+| Plainer wording | "Rewrite long sentences in plain English. Keep the meaning and a similar length." | Words such as "must", "may" and "not" |
+| Consistent terms | "Always write 'customer' instead of 'client'." | Plurals, and capital letters at the start of a sentence |
+
+Notice that each instruction asks for one thing. If you need three of these changes, make three runs and review three short lists. It feels slower, but a list with one kind of change can be checked at a glance, while a mixed list has to be read word by word.
+
+### A second example: changing a name in a handbook
+A small company has a staff handbook as a PDF, and the person handling holiday requests has changed. The editor saves a copy, opens Gold AI and types: "Replace Dana Reed with Sam Cole. Do not change anything else." The list shows the full name on several pages, and those lines are approved.
+
+A search with Ctrl+F for "Dana" then finds two leftovers: a sentence that says "ask Dana before booking", and an email address. The first is fixed with a second short instruction. The email address is changed by hand with **E**, because it has to match a real mailbox and nobody should guess at it. The last step is a search for "Reed", which finds nothing, so the file is saved. The pattern to copy is simple: let AI handle the repeats, then use search to prove that nothing is left.
+
+## What to do when the AI result is not right
+A disappointing result usually has an ordinary cause, and rewording the instruction solves most of them.
+
+| Problem | Likely cause | What to try |
+|---|---|---|
+| No changes are proposed for a page | The page is a scan with no text lines | Run OCR with Ctrl+Shift+O, then run the instruction again |
+| Some matches are missing | The wording is split across two lines, or written differently | Search for each variation and edit it by hand |
+| Too many lines are changed | The instruction was too broad | Untick everything, add "do not change" limits and run again |
+| New text is too long for its space | The model was free to expand the wording | Ask for "the same length or shorter" |
+| The provider returns an error | A wrong key, a usage limit or no connection | Press **Test connection** and check your account with the provider |
+
+If two attempts do not give you what you want, stop and edit by hand. A short list of manual changes is often quicker than a third attempt, and [how to edit text in a PDF for free](/articles/how-to-edit-text-in-a-pdf-for-free/) shows the method. AI output can also differ between runs, so never assume that a second run will repeat the first one exactly. Review each list as if it were new.
 
 ## When not to use AI to edit a PDF
 Some jobs are better kept away from AI altogether:
