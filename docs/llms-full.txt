@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (84)
+## All guides (85)
+### How to Check a Box in a PDF
+https://pdf.gold/articles/how-to-check-a-box-in-a-pdf/
+Check a box in a PDF by clicking it, or add an X or tick when the box is only a printed square. How to undo a tick, fix stuck boxes and save.
+
 ### How to Fill a Non-Fillable PDF Form
 https://pdf.gold/articles/how-to-fill-a-non-fillable-pdf-form/
 Fill a non-fillable PDF form by typing straight onto the page. Line up answers, tick boxes, handle one-letter squares, sign and save, all offline.

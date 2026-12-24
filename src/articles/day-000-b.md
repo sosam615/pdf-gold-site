@@ -219,7 +219,7 @@ title: How to Change a Price in a PDF
 description: Change a price, number or total in a PDF without breaking the layout. Step-by-step for free on Windows, plus a note on honest use.
 topic: editing
 date: 2026-10-18
-modified: 2026-12-01
+modified: 2026-12-24
 faq: How do I change a number in a PDF? || Use Edit text: click the line containing the number and retype it.
 faq: Can I change a price in a scanned invoice? || Yes, run Recognize text first and then edit the recognised line.
 faq: Is it okay to edit a PDF invoice? || Only edit documents you own or are authorised to change, and keep the original. Altering documents to deceive is illegal in many places.
@@ -286,6 +286,44 @@ PDF editors treat a price as text. Nothing on the page updates by itself, so do 
 | Deposit (50%) | $2,200.00 | $2,337.50 | Total × 0.50 |
 
 One changed item produced five new figures. Tick each row off as you edit it. If a deposit has already been paid, do not change that line; leave it as paid and adjust the balance due instead.
+
+## Raising every price in a price list
+A price list or menu is a different job from a quote, because twenty or thirty numbers change at once and there is no total to warn you about a mistake. Work from a written list instead of calculating as you type.
+
+Make a small table in a spreadsheet with the item, the old price, the exact new price and the rounded price you will print. For a 6% increase it might start like this:
+
+| Item | Old price | Old × 1.06 | Printed price |
+|---|---|---|---|
+| Haircut | $35.00 | $37.10 | $37.00 |
+| Color | $80.00 | $84.80 | $85.00 |
+| Blow-dry | $22.00 | $23.32 | $23.50 |
+| Treatment | $45.00 | $47.70 | $48.00 |
+
+Decide on the rounding rule before you start, for example to the nearest half dollar, and use it for every row. Then edit the PDF one column at a time, from top to bottom, and tick off each row in the spreadsheet. When you reach the end, read the new prices aloud from the PDF while you look at the spreadsheet. Two rows that were swapped are easy to miss on screen and easy to hear.
+
+If most of the document changes, or if items are being added and removed as well, go back to the original word processor or design file and export a new PDF. Editing the PDF is quickest when the layout stays the same and only the numbers move.
+
+## Showing a discount next to the old price
+Sometimes the old price should stay visible, because the customer is meant to see the saving. In that case do not edit the number. Draw a line through it with the strikethrough tool, then press **T** and type the new price beside it, in the same size.
+
+Check three things before you send it:
+
+- **There is room.** If the column is too narrow for two prices, put the new one directly below the old one.
+- **The total uses the new price.** The struck-out figure is only for show and must not be added up.
+- **The end date is there.** If the offer is limited, type the last day next to the price, so an old copy of the file does not cause an argument later.
+
+This is the opposite of removing a price. A struck-out number is still in the file, and anyone can search for it or copy it. Use it only when you are happy for the reader to know the earlier figure.
+
+## Prices in another currency or number format
+Changing the currency means more than swapping the symbol. Countries write the same amount in different ways, and a separator in the wrong place can turn one thousand into one.
+
+| Style | Example |
+|---|---|
+| Comma for thousands, point for decimals | 1,250.00 |
+| Point for thousands, comma for decimals | 1.250,00 |
+| Space for thousands, comma for decimals | 1 250,00 |
+
+Follow the style that the document already uses. If you are preparing a version for a customer abroad, change every amount on the page to one style, including amounts inside sentences. Add the three-letter code, such as USD, CAD or EUR, at least once near the total, because the $ sign is used by several countries. If you converted the amount, write the exchange rate and its date in a short note, so both sides can see how you reached the figure.
 
 ## Check the saved copy
 Close the file, open the saved copy again and go through these tests before you send it:
