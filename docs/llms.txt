@@ -29,6 +29,7 @@
 - [Unlock PDF](https://pdf.gold/tools/unlock-pdf/): Remove the open-password from your own PDF so it opens without asking. Free, private, runs in your browser.
 
 ## Guides
+- [How to Fill Out a Tax Form PDF](https://pdf.gold/articles/how-to-fill-out-a-tax-form-pdf/): Fill out a tax form PDF on your own computer: get the right form, type ID numbers and amounts, check the totals, sign, save and protect the file.
 - [How to Check a Box in a PDF](https://pdf.gold/articles/how-to-check-a-box-in-a-pdf/): Check a box in a PDF by clicking it, or add an X or tick when the box is only a printed square. How to undo a tick, fix stuck boxes and save.
 - [How to Fill a Non-Fillable PDF Form](https://pdf.gold/articles/how-to-fill-a-non-fillable-pdf-form/): Fill a non-fillable PDF form by typing straight onto the page. Line up answers, tick boxes, handle one-letter squares, sign and save, all offline.
 - [How to Make a PDF Form Fillable](https://pdf.gold/articles/how-to-make-a-pdf-form-fillable/): Make a PDF form fillable by adding real form fields with a form builder, or type straight onto a flat form for free. What works and what to avoid.
@@ -68,7 +69,6 @@
 - [How to Change the Font Size in a PDF](https://pdf.gold/articles/how-to-change-the-font-size-in-a-pdf/): Change the font size in a PDF for free on Windows: resize one line, fit new text to the page and keep the layout tidy, all offline in Gold PDF.
 - [How to Add Text to a PDF Document](https://pdf.gold/articles/how-to-add-text-to-a-pdf-document/): Add text to a PDF for free on Windows: place new words anywhere on the page, match the size and colour, fill flat forms and save offline.
 - [How to Edit a PDF Offline on Windows](https://pdf.gold/articles/how-to-edit-a-pdf-offline-on-windows/): Edit a PDF on Windows with no internet and no upload: change text, fill forms, sign, OCR and redact locally with the free Gold PDF editor.
-- [How to Change a Date in a PDF](https://pdf.gold/articles/how-to-change-a-date-in-a-pdf/): Change a wrong date in a PDF, such as an invoice, contract or certificate, without the source file. Free and offline on Windows with Gold PDF.
 
 ## Localized home pages
 - [English](https://pdf.gold/)

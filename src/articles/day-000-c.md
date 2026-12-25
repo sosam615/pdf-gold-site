@@ -3,7 +3,7 @@ title: How to OCR a PDF Offline Without Uploading
 description: Run OCR on a PDF without uploading it to a website. Gold PDF recognises text on your own computer or Android phone, offline and free.
 topic: ocr
 date: 2026-10-18
-modified: 2026-12-04
+modified: 2026-12-25
 faq: Can OCR work without internet? || Yes. Gold PDF bundles English and Hebrew, and other languages work offline after a one-time model download.
 faq: Why avoid online OCR for private documents? || Uploading sends your file to someone else's server; local OCR keeps it on your computer.
 faq: Is offline OCR slower? || It depends on your computer; a typical page takes several seconds.
@@ -71,11 +71,41 @@ If you start from paper, Gold PDF can also scan to PDF: with a scanner on Window
 ## A worked example: a medical letter on a train
 A user receives a three-page hospital letter as a scanned PDF and needs to search it for a medication name and copy a paragraph into a message to their family doctor. They are on a train with patchy mobile data and do not want the letter on any website. They open it in Gold PDF on their laptop, switch Wi-Fi off, press Ctrl+Shift+O and wait less than a minute. Ctrl+F finds the medication on page two. They copy the paragraph, compare the dosage figures with the image and correct one digit that was read as a letter. They save a searchable copy with Ctrl+Shift+S and add a password before sending it, so the letter stays protected on the way. At no point did the document touch the internet.
 
+## How to prepare offline OCR before you lose the connection
+The only part of offline OCR that may need the internet is getting a language model. English and Hebrew are already inside Gold PDF. If you work with French, Arabic, Japanese or another language, prepare while you are still online:
+
+1. Open any short scan in that language.
+2. Choose the recognition language in the settings and press **Ctrl+Shift+O**. The model downloads once.
+3. Search the result for a word you can see on the page.
+4. Turn the network off and run recognition on a second scan. If it works, you are ready to travel.
+
+Do this on every device you plan to use. A model downloaded on your laptop is not on your phone.
+
+## What to do when offline OCR fails or gives poor text
+Most problems have a simple cause, and none of the fixes requires a website:
+
+| What you see | Likely cause | What to try |
+|---|---|---|
+| Recognition stops at the start with no network | The language model was never downloaded | Connect once, run that language, then disconnect again |
+| The text is nonsense | The wrong language was chosen | Choose the language printed on the page and run it again |
+| Some pages are fine and others are not | Pages are sideways, dark or blurred | Rotate or rescan those pages, then repeat |
+| It is very slow | A long file with large page images | Close other programs, or extract the pages you need and recognise only those |
+| Search finds nothing | You opened the original scan, not the saved copy | Open the copy you saved after recognition |
+
+If one page matters more than the rest, work on it alone. Extract that page, recognise it and proofread it properly. That is faster than repeating a whole file to improve a single paragraph.
+
+## A second example: a small office with a drawer of contracts
+A two-person office has forty signed contracts as scans and wants to find them by client name. The contracts include bank details, so uploading them is not an option. They copy the scans to a working folder and leave the originals untouched.
+
+They begin with three files, not forty. In Gold PDF they run recognition on each, search for the client's name and compare the amounts with the image. Two are fine. The third was scanned at an angle, so they scan it again from paper. Now they know what a good scan looks like in their office, and they work through the rest in small groups, saving each result with "searchable" at the end of its name.
+
+At the end they open five random copies and search for a word from the last page of each, which confirms that recognition reached the end of the file. The originals go to a backup drive. The whole job was done without sending a single contract to an outside service.
+
 ## Privacy beyond the upload
 Avoiding an upload removes the largest risk, but it is not the only one. Once the text is recognised it can be copied and searched, so a confidential file becomes easier to search by anyone who opens it. If you need to share a document, remove or hide the private parts first with a real redaction tool, not a black box, and consider adding a password. See [how to password protect a PDF for free](/articles/how-to-password-protect-a-pdf-for-free/) for the encryption step. Keep the working copy in a folder only you can open, and delete temporary exports you no longer need.
 
 ## What Gold PDF does and does not do here
-Gold PDF is a free PDF editor for Windows, macOS, Linux and Android (no iPhone version yet) that works offline, needs no account and does not upload your document during recognition. It bundles English and Hebrew, and it adds an invisible text layer so the page keeps its look while becoming searchable. It does not read handwriting reliably, it cannot fix a badly distorted photo, so check the result on any page where accuracy matters.
+Gold PDF is a free PDF editor for Windows, macOS, Linux and Android (no iPhone version yet) that works offline, needs no account and does not upload your document during recognition. It bundles English and Hebrew, and it adds an invisible text layer so the page keeps its look while becoming searchable. It does not read handwriting reliably, and it cannot fix a badly distorted photo, so check the result on any page where accuracy matters.
 
 > **Common mistakes**
 > - Using an online tool "just once" for a confidential page.
