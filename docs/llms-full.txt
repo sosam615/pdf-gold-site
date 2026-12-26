@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (86)
+## All guides (87)
+### How to Sign a PDF With a Scanned Signature
+https://pdf.gold/articles/how-to-sign-a-pdf-with-a-scanned-signature/
+Sign a PDF with a scanned signature: scan your handwriting, crop and clean the image, import it, place it on the line and save. Free and offline.
+
 ### How to Fill Out a Tax Form PDF
 https://pdf.gold/articles/how-to-fill-out-a-tax-form-pdf/
 Fill out a tax form PDF on your own computer: get the right form, type ID numbers and amounts, check the totals, sign, save and protect the file.

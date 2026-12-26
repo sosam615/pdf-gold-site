@@ -121,7 +121,7 @@ title: Best Free PDF Redaction Tool for Windows
 description: What makes a good free PDF redaction tool: real content removal, metadata cleaning, OCR and offline use — and how Gold PDF measures up.
 topic: compare
 date: 2026-10-18
-modified: 2026-12-06
+modified: 2026-12-26
 faq: What makes a redaction tool trustworthy? || It must remove the underlying text and image data, clear metadata and let you verify the saved file.
 faq: Is Gold PDF's redaction real? || Redacted pages are rebuilt on save so the original content is not in the file; verify by searching the saved PDF.
 faq: Can it redact scans? || Yes, run OCR first so words can be found and redacted.
@@ -203,6 +203,44 @@ The whole job takes a few minutes per file, and the original statements never le
 - **Can you verify the result yourself** with search and copy, without trusting a status message?
 
 A tool that answers all five well is worth keeping. One that cannot answer the first should not be used for anything that matters.
+
+## Planning what to redact in a longer document
+A good tool cannot remove what you never marked. In a file of more than a few pages, missed items are a bigger practical risk than the redaction itself, so decide what has to go before you draw the first box.
+
+Read the document once without redacting and write down every kind of detail that identifies someone or reveals something private. Then think about the other forms each one takes. The same information rarely appears in only one way:
+
+| Item | Other forms to search for |
+|---|---|
+| Full name | Surname alone, first name alone, initials, email address |
+| Phone number | With and without spaces, dashes or country code |
+| Account number | Grouped digits, last four digits, payment references |
+| Address | Street name alone, postcode, city in a signature block |
+| Date of birth | Numeric and written-out formats, age |
+| Company name | Short name, logo, web domain |
+
+Search for each form with **Ctrl+F** and work through every hit. Then page through the file by eye, because search cannot find handwriting, logos, stamps or faces, and recognition can misread a poor scan. Headers, footers, attachments copied into the pages and signature blocks are the places most often skipped.
+
+## Keeping the original and the redacted copy apart
+Redaction is meant to be permanent, so the unredacted file is the only place the removed content still exists. Protect yourself from two opposite mistakes: losing the original, and sending it by accident.
+
+1. Make a copy before you start and work only on that copy.
+2. Name the files so they cannot be confused, such as "statement-ORIGINAL-private.pdf" and "statement-redacted.pdf".
+3. Keep them in different folders, and attach files to email only from the folder that holds redacted copies.
+4. If the recipient needs only some pages, extract that page range first. Pages you do not send cannot leak.
+5. Open the attachment in your draft email before you press send, and confirm it is the redacted one.
+
+For a file that stays sensitive even after redaction, add an AES-256 password and pass it on by phone or message. That limits who can open the copy, but it is no replacement for removing what the reader should not see.
+
+## A five-minute check before sending
+Do this on the saved file, not on the copy still open with your edits:
+
+- Close it, reopen it and scroll through every page at normal size.
+- Search again for two or three of the most sensitive items.
+- Try to select text around one of the black bars.
+- Read the document properties.
+- Ask whether the visible context gives the answer away, such as a short gap next to a job title that only one person holds.
+
+The last point is one no software can handle for you. A perfectly removed name is still obvious if the sentence around it describes the person.
 
 ## Limits
 Rebuilt pages are images with a text layer, so file sizes can grow. It does not provide court-specific templates, redaction logs or batch automation, and it has no iPhone version yet.
