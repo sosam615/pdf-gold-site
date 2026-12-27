@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (87)
+## All guides (88)
+### How to Draw a Signature in a PDF
+https://pdf.gold/articles/how-to-draw-a-signature-in-a-pdf/
+Draw a signature in a PDF with a mouse, touchpad, finger or stylus. Save it once, place it on the line and reuse it. Free and offline.
+
 ### How to Sign a PDF With a Scanned Signature
 https://pdf.gold/articles/how-to-sign-a-pdf-with-a-scanned-signature/
 Sign a PDF with a scanned signature: scan your handwriting, crop and clean the image, import it, place it on the line and save. Free and offline.

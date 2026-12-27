@@ -456,7 +456,7 @@ title: How to Password Protect a PDF for Free
 description: Add a password to a PDF for free with AES-256 encryption on Windows. Offline, no upload, no account. Step by step with Gold PDF.
 topic: security
 date: 2026-10-18
-modified: 2026-12-10
+modified: 2026-12-27
 faq: What encryption does Gold PDF use? || AES-256 password encryption when you save a protected PDF.
 faq: Can Gold PDF open a PDF if I forgot the password? || No. It opens protected files only when you enter the correct password.
 faq: How do I remove the password? || Open the file, choose Password, click Remove password and save a new copy.
@@ -534,6 +534,42 @@ If none of this works, open your own protected copy and type the password you se
 
 ## Protecting several files at once
 When a set of documents belongs together, such as a year of statements, you can merge them into one PDF first and protect the combined file. The recipient then types one password once, and nothing gets left behind. Keep the files separate if different people should see different documents, and give each person their own passphrase. See [how to merge two PDF files into one](/articles/how-to-merge-two-pdf-files-into-one/) for the first step. Check the merged page order before you encrypt, and name the file so it is clear what is inside without revealing private details, since a file name stays readable even when the contents are locked.
+
+## When to add the password: the right order of steps
+Encryption should be the last thing you do to a document. If you protect a file first and keep editing, you end up with several versions and no clear idea of which one is safe to send. This order works for most documents:
+
+1. **Finish the content.** Correct typos, fill in the fields and delete pages the recipient does not need.
+2. **Redact what must stay private.** The recipient will have the password, so anything left on the page is visible to them.
+3. **Sign and date it.** Place your signature once the text is final.
+4. **Remove metadata.** Author names and similar details are easy to forget, because they are not on the page.
+5. **Set the password and save a new copy.** In Gold PDF the password takes effect when the file is saved. Choosing a password and closing without saving leaves the file on your disk unprotected.
+6. **Test the copy.** Close it, open it again and check that the password prompt appears.
+
+Step 5 causes the most trouble. Setting the password in the dialog does not change the file that is already in your folder, or a copy you attached to an email earlier. Attach the file only after you have saved and tested it.
+
+## Three copies people forget to protect
+A protected PDF is of little use if the same document sits unprotected somewhere else. After you encrypt a file, think about where else it exists:
+
+- **The downloads folder.** If the document came by email or from a website, the original download is probably still there.
+- **The sent folder.** An earlier draft you emailed without a password stays in your mailbox and in the recipient's. Adding a password now does not affect it.
+- **Synced folders and backups.** A cloud folder may keep older versions of a file after you replace it. Check its version history if the document is sensitive.
+
+You do not have to delete every copy. Keeping one unprotected original in a safe place is sensible, because a forgotten password cannot be recovered. The aim is to know where that original is, and to clear away the ones you do not need.
+
+A clear naming habit helps. If you call the working file "lease.pdf" and the encrypted one "lease-protected.pdf", you can see at a glance which of them to attach.
+
+## Is a password the right tool for this document?
+Before you encrypt, ask what you are worried about. The answer often points to a different step, or to two steps together.
+
+| Your worry | What to do |
+|---|---|
+| A stranger might open the attachment | Set a password and send it separately |
+| The recipient should not see one figure or name | Redact it, then set a password if the rest is private |
+| Someone might change the text | Keep your own dated copy, so you can compare the two |
+| The file reveals who wrote it | Remove the metadata |
+| The document is public anyway | Skip the password, since it only slows readers down |
+
+For a file that many people need to read, a shared password soon stops being a secret. In that case, limit who receives the document in the first place.
 
 ## Sharing securely
 Send the file and the password by different channels. For sensitive data also clear metadata first: [how to remove metadata from a PDF](/articles/how-to-remove-metadata-from-a-pdf-before-sharing/).
