@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (88)
+## All guides (89)
+### How to Sign Multiple PDF Documents Quickly
+https://pdf.gold/articles/how-to-sign-multiple-pdf-documents-quickly/
+Sign multiple PDF documents quickly: save your signature once, open the files in tabs, copy it from one to the next and check each. Free and offline.
+
 ### How to Draw a Signature in a PDF
 https://pdf.gold/articles/how-to-draw-a-signature-in-a-pdf/
 Draw a signature in a PDF with a mouse, touchpad, finger or stylus. Save it once, place it on the line and reuse it. Free and offline.

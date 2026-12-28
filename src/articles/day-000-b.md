@@ -3,7 +3,7 @@ title: How to Remove Metadata From a PDF Before Sharing
 description: PDFs carry hidden author, title and software details. Learn how to remove PDF metadata before you share a file, free on Windows with Gold PDF.
 topic: redaction
 date: 2026-10-18
-modified: 2026-11-27
+modified: 2026-12-28
 faq: What metadata does a PDF contain? || Common fields are title, author, subject, keywords, creator application, producer and creation or modification dates, plus optional XMP data.
 faq: Does removing metadata change how the PDF looks? || No. It only clears the hidden information fields.
 faq: Is metadata removed when I redact? || In Gold PDF, saving a document with redactions also clears metadata automatically.
@@ -95,6 +95,39 @@ The routine takes a minute or two. It matters most for files that go outside you
 Clearing metadata is not always the right choice. Inside a team, an accurate title and author help people find files in search and tell versions apart. Some archives and publishing systems read the title field to label a document, so an empty title can make a file harder to find later. Organisations that file documents for records may also have their own rules about what has to stay.
 
 A practical middle way is to keep your internal files as they are and clear metadata only on the copies you send out. If you want a helpful title on a shared file, set a neutral one in your word processor before you export, such as "Quote 2026-114", so the title describes the document rather than its history.
+
+## What stays in the file after you remove metadata
+Removing metadata is a narrow job, and it helps to know where it stops. In Gold PDF it empties the title, author, subject and keywords, deletes the document's XMP block, and replaces the names of the creating programs with "Gold PDF". Some other details are outside its reach.
+
+| Detail | Removed? | What to do about it |
+|---|---|---|
+| Title, author, subject, keywords | Yes | Reopen the saved copy and check the properties |
+| Document-level XMP | Yes | Nothing more is needed |
+| Name of the original software | Replaced | The file now names Gold PDF instead |
+| Creation and modification dates | Do not count on it | Check the dates in another viewer if they matter |
+| Text, headers and footers | No | Edit or redact them on the page |
+| Comments and bookmarks | No | Review them separately |
+| File name and folder dates | No | Rename the copy before you send it |
+
+Dates deserve a moment of thought. A creation date can show that a "new" proposal was written a year ago. If that would be a problem, look at the dates in the finished copy before it leaves your computer. One practical answer is to export a fresh PDF from the source document, then clear the metadata on that.
+
+## How to edit metadata instead of deleting it
+Sometimes you want to correct a field, not empty it. A report may carry the title of the template it was built from, or the author field may name a colleague who left. Replacing the text is better than leaving a blank when the file will be published, because some viewers and search engines show the title to readers.
+
+1. Open a copy of the PDF in Gold PDF and open the document properties.
+2. Change the title to something a stranger would understand, such as "Visitor Parking Guide 2026".
+3. Put the organisation in the author field, or leave it empty.
+4. Remove keywords that were meant for internal use.
+5. Save, reopen the file and read the fields again.
+
+If the old values are sensitive, use **Remove metadata** and save first, then add the new title. That way the separate XMP copy is cleared as well, and an old title does not survive there while the visible field looks correct.
+
+## A second example: publishing a report on a website
+A small charity wants to post its annual report. The layout came from a volunteer, whose full name is in the author field, and the title still says "Template 2023 copy 2".
+
+The office manager saves a copy, removes the metadata and saves again. Then she opens the document properties, types "Annual Report 2026" as the title and enters the charity's name as the author. She checks the bookmarks, finds one called "Budget - ask Tom" and goes back to the source document to fix it before exporting again. That means repeating the metadata step on the new export, which takes a minute.
+
+Finally, she opens the finished copy in a different PDF viewer and reads the properties there. A second program is a useful check, because it may show fields that the first one does not list. Only then does she upload the file. Once a document is public, other people may already have downloaded it, so a later correction cannot call the first version back.
 
 ## Good sharing habits
 - Remove metadata, then send the saved copy — never the original.
