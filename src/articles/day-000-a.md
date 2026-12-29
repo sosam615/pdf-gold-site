@@ -3,7 +3,7 @@ title: How to Redact a PDF So It Cannot Be Undone
 description: A black box is not redaction. Learn how to redact a PDF so the hidden text is truly removed from the file, step by step, free on Windows.
 topic: redaction
 date: 2026-10-18
-modified: 2026-11-22
+modified: 2026-12-29
 faq: Is a black rectangle enough to redact a PDF? || No. A rectangle only sits on top of the text; anyone can select, copy or delete it. True redaction removes the text and image data underneath.
 faq: How can I check my redaction worked? || Open the saved file, press Ctrl+F and search for the redacted word, then try selecting the area and pasting into a text editor. Nothing should appear.
 faq: Does redaction change the rest of my PDF? || Only the pages with redactions are rebuilt. Other pages stay exactly as they were.
@@ -104,6 +104,34 @@ A short routine is more reliable than careful reading, because tired eyes skip r
 
 ## A final read-through
 Tools remove what you mark, and tests confirm what is gone, but neither can tell you what should have been marked. Before you send the file, read it once from the first page to the last, as the recipient would. Look at headers, footers, small print, captions under images, and the last page, where a contact name or reference number often hides. A two-minute read-through catches the mistakes that no search can find, such as a nickname, a description that identifies someone without naming them, or a number written out in words.
+## What to do if you already sent a badly redacted PDF
+Sometimes the problem is found after the file has left your computer: someone replies that they can copy the text under a black bar. You cannot pull a file back out of another person's inbox, but you can limit how far it travels. Work in this order.
+
+1. **Confirm it.** Open the exact file you sent, not your working copy. Drag across the covered area, copy, and paste into a text editor. Press Ctrl+F for the hidden word. Now you know what is really exposed.
+2. **Stop new access.** If you shared a link, remove the link or replace the file behind it. If the file sits on a website, a shared drive or a ticket system, take it down there, and check for older versions that the system keeps.
+3. **Ask for deletion.** Write to each recipient, say which file to delete, including copies in downloads and forwarded messages, and ask for a short confirmation. Do not repeat the sensitive detail in your message.
+4. **Tell the right person.** In a company, inform whoever handles privacy or security. Laws such as the GDPR can set short deadlines for reporting a personal data breach, so do not wait until you have tidied everything up.
+5. **Protect what was exposed.** If an account number, password or ID number leaked, the owner should be told so they can change it or watch for misuse.
+6. **Redact again from the original.** Start from the unredacted source, use the Redact tool, save under a new name and run the checks above before you send anything.
+
+A new name matters. If the corrected file is called the same as the bad one, people can easily open the old attachment and believe it is the fixed version. Something like "letter-redacted-v2.pdf" removes the doubt.
+
+## A two-minute test from the recipient's side
+Before any redacted file goes out, try to break it yourself, as a curious reader would.
+
+| Test | What to do | What a safe file does |
+|---|---|---|
+| Search | Press Ctrl+F for each hidden word, and for part of it | Finds nothing |
+| Copy all | Select all the text on the page and paste it into a text editor | The hidden words are missing |
+| Click the bar | Try to select, move or delete a black bar | The bar is part of the page and does not move |
+| Properties | Look at the title, author, subject and keywords | No names or internal project words |
+| File name | Read the name you are about to attach | Contains no name, ID or case detail |
+| Second app | Open the file in a different PDF viewer, such as a web browser | Gives the same results |
+
+The file name is the step that no redaction tool can do for you. A perfectly redacted letter called "dismissal-J-Smith.pdf" still tells the reader who it is about. The same applies to the subject line and the text of the email that carries it.
+
+If the file fails any test, do not patch the sent copy. Go back to the original, work out why the item was missed, and add that check to your routine for next time.
+
 For a short overview of the tool, see [Redact a PDF](/redact-pdf/).
 =====
 title: Does Drawing a Black Box Redact a PDF

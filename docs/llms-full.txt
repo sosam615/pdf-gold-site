@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (89)
+## All guides (90)
+### Is an Electronic Signature on a PDF Legal
+https://pdf.gold/articles/is-an-electronic-signature-on-a-pdf-legal/
+Is an electronic signature on a PDF legal? Usually yes for everyday documents. See the main laws, the exceptions and what makes a signature hold up.
+
 ### How to Sign Multiple PDF Documents Quickly
 https://pdf.gold/articles/how-to-sign-multiple-pdf-documents-quickly/
 Sign multiple PDF documents quickly: save your signature once, open the files in tabs, copy it from one to the next and check each. Free and offline.
