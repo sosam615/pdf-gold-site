@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (90)
+## All guides (91)
+### How to Fill a PDF Form in Hebrew
+https://pdf.gold/articles/how-to-fill-a-pdf-form-in-hebrew/
+Fill a PDF form in Hebrew for free: type right to left in form fields or on flat pages, handle numbers and dates, sign, save and check the result.
+
 ### Is an Electronic Signature on a PDF Legal
 https://pdf.gold/articles/is-an-electronic-signature-on-a-pdf-legal/
 Is an electronic signature on a PDF legal? Usually yes for everyday documents. See the main laws, the exceptions and what makes a signature hold up.

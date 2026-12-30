@@ -138,7 +138,7 @@ title: Does Drawing a Black Box Redact a PDF
 description: No — drawing a black box only covers text. Here is why boxes, highlights and whiteout fail, and what real PDF redaction does differently.
 topic: redaction
 date: 2026-10-18
-modified: 2026-11-24
+modified: 2026-12-30
 faq: Can you copy text from under a black box in a PDF? || Yes, if the box is just a drawing. The text beneath is still in the file, so it can be selected, copied or exposed by deleting the shape.
 faq: Is highlighting text in black the same as redacting? || No. A black highlight is still a visual layer on top of the text.
 faq: What does a real redaction tool do? || It deletes the covered text and image data from the file and clears related metadata, then saves.
@@ -220,6 +220,30 @@ Each of these changes how the page looks, not what the file holds. A real redact
 Most people learn to hide information on paper, where a marker really does destroy what is underneath. A PDF behaves more like a stack of transparent sheets: text on one, drawings on another, comments on a third. Covering one sheet with another hides nothing from someone who lifts the top sheet. Offices that switch from paper to PDF often keep the old habit, which is why the safest rule is to treat every black bar as suspicious until the saved file has passed the tests above.
 
 The same habit causes a second, quieter leak. Even when the visible text is removed properly, a name can stay in the document title, the author field, a bookmark or an old comment. Gold PDF clears the document metadata when it saves a redaction, but bookmarks and comments you wrote yourself are worth a quick look. The checklist in [how to remove metadata from a PDF before sharing](/articles/how-to-remove-metadata-from-a-pdf-before-sharing/) covers these places.
+
+## What to do if you already sent a file with black boxes
+Finding out after sending is unpleasant, and it happens to careful people. You cannot pull a file back from someone's inbox, but acting quickly limits how far it travels.
+
+1. **Confirm the problem.** Open the exact file you sent, copy the area around a black box and paste it into a text editor. Then you know what was exposed, instead of guessing.
+2. **Remove access where you can.** If you shared a link, turn it off or replace the file behind it. If the file is on a website or a shared drive, take it down and check for older versions kept by the service.
+3. **Ask the recipients to delete it.** Write plainly: the file sent at a given time was not properly redacted, please delete it and any copies, and confirm when done. Do not repeat the sensitive details in that message.
+4. **Make a proper version.** Start from the original document, not from the boxed copy. Redact it, save it under a new name and test it before it goes anywhere.
+5. **Tell whoever needs to know.** If the file held other people's personal information, your organisation or the law where you live may require a report within a short time. Ask the person responsible for privacy, or a lawyer, rather than deciding alone.
+6. **Change what can be changed.** A leaked password or access code should be replaced. A date of birth cannot be, so warn the person affected to watch for suspicious messages.
+
+## Fixing a file that only has black boxes
+If the boxed copy is all you have, you can often still repair it. Do not add more boxes on top. Open the file, press **R** and drag over every place where a box sits, going slightly beyond its edges, so the text and image data underneath are included in the redaction. Then save under a new name.
+
+Afterwards, run the copy, search and shape tests again on every page, not only the ones you remember boxing. Long documents are where one page gets missed. A simple way to stay organised is to write a short list before you start:
+
+| What to list | Example | How to check it |
+|---|---|---|
+| Names | A witness or a child | Search each first and family name separately |
+| Numbers | Account, identity or phone numbers | Search the last four digits |
+| Places | A home address | Search the street name |
+| Signatures and photos | A signed last page | Look at every page, because search cannot find pictures |
+
+Working from a list turns "I think I got everything" into something you can actually verify. If a colleague can spare ten minutes, ask them to try to recover the information from your finished file. A second pair of eyes often notices the repeated name in a footer or the reference number in a page header that the author has stopped seeing.
 
 ## When a black box is still fine
 A drawn box is not useless. It is a reasonable choice when nothing under it is secret: hiding a distracting background on a slide you are about to present, masking a layout guide, or covering a printing mark on a page you will print and shred. The rule is simple. If it matters whether someone can read what is underneath, the box is not enough.
