@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (91)
+## All guides (92)
+### How to Fill a PDF Form in Another Language
+https://pdf.gold/articles/how-to-fill-a-pdf-form-in-another-language/
+Fill a PDF form in another language for free: understand each question, type accents or other scripts, get dates and names right, and check the saved copy.
+
 ### How to Fill a PDF Form in Hebrew
 https://pdf.gold/articles/how-to-fill-a-pdf-form-in-hebrew/
 Fill a PDF form in Hebrew for free: type right to left in form fields or on flat pages, handle numbers and dates, sign, save and check the result.

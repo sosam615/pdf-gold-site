@@ -257,7 +257,7 @@ title: How to Permanently Remove Text From a PDF
 description: Deleting or covering text in a PDF often leaves it in the file. Learn how to remove text permanently so it cannot be recovered, free on Windows.
 topic: redaction
 date: 2026-10-18
-modified: 2026-11-26
+modified: 2026-12-31
 faq: Does deleting text in a PDF remove it for good? || Not always. Some editors only hide it, and an older copy of the text can remain in the file structure. Use a redaction or secure-save workflow and verify.
 faq: How do I remove text from a scanned PDF? || Recognize the text first, then redact the lines you want removed; the page is rebuilt on save.
 faq: Will other text on the page stay searchable? || Yes. Gold PDF restores the remaining words as an invisible text layer.
@@ -346,6 +346,34 @@ A scanned page is a picture of paper. The words on it are pixels, so there is no
 OCR is what makes the scanned text findable, not what removes it. The removal itself happens when the redacted page is rebuilt on save. On a scanned page, that rebuild burns the bar into the image, so the covered words are no longer in the picture or in the text layer. For more on recognizing scans, see [how to OCR a scanned PDF for free](/articles/how-to-ocr-a-scanned-pdf-for-free/).
 
 One honest limit: OCR can misread blurred or unusual text, so a search after OCR may still miss a copy of the word. On scanned pages, always look as well as search.
+
+## Old copies that still hold the removed text
+Removing text from one file does nothing to the other copies of it. A PDF that has been worked on for a week often exists in several places, and each one still contains the original wording.
+
+| Where a copy may be | Why it is easy to miss | What to do |
+|---|---|---|
+| The original in your folder | Its name is almost the same as the cleaned file | Rename the clean file clearly and move the original elsewhere |
+| Sent and received email | The attachment stays with the message | Send only the new file, in a new message rather than a reply that carries the old one |
+| Cloud storage | Many services keep earlier versions of a file | Upload the clean copy as a new file, not as a new version of the old one |
+| The source document | The word processor file still has the full text | Do not share it together with the PDF |
+| Downloads folder and backups | Copies are made without you noticing | Search your computer for the file name |
+
+Keep the original if you may need it, but store it apart from the file you intend to share. Mixing them up is one of the simplest ways to leak something you had carefully removed.
+
+If the full version has already gone out, a cleaned copy will not call it back. Ask the recipient to delete the first file, replace any shared link, and treat the exposed detail as known. A password or an access code should be changed, not only removed from the document.
+
+## Can the reader work out what you removed?
+Text can be gone from the file and still be easy to guess. A black bar shows where something was and roughly how long it was. The sentence around it may do the rest.
+
+Take this line: "The payment of [removed] was sent to our only supplier in Haifa." The amount is gone, but the supplier may be obvious to anyone who knows the company. Before you save, read each page as a stranger would and ask three questions:
+
+1. **Does the sentence still point to the answer?** If so, redact a longer piece, or the whole sentence.
+2. **Does another page give it away?** A total, a table row or an appendix can reveal a figure you hid on page one. If a table shows two parts and their sum, hiding one part achieves nothing.
+3. **Does the length of the bar help?** When there are only two possible names, one short and one long, the size of the bar can be enough. Make the bars wider than the words, and similar in size.
+
+This matters most for names in small groups, prices in a bid and anything that can be calculated. No editor can judge it for you, because the software sees words and not what your reader already knows.
+
+For material that will be published rather than sent to one person, go a step further and follow [how to anonymize a PDF before publishing it](/articles/how-to-anonymize-a-pdf-before-publishing-it/). For contracts, where defined terms and schedules repeat the same details, see [how to redact a contract before sharing it](/articles/how-to-redact-a-contract-before-sharing-it/).
 
 > **Common mistakes**
 > - Using Whiteout for confidential data.

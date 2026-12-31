@@ -29,6 +29,7 @@
 - [Unlock PDF](https://pdf.gold/tools/unlock-pdf/): Remove the open-password from your own PDF so it opens without asking. Free, private, runs in your browser.
 
 ## Guides
+- [How to Fill a PDF Form in Another Language](https://pdf.gold/articles/how-to-fill-a-pdf-form-in-another-language/): Fill a PDF form in another language for free: understand each question, type accents or other scripts, get dates and names right, and check the saved copy.
 - [How to Fill a PDF Form in Hebrew](https://pdf.gold/articles/how-to-fill-a-pdf-form-in-hebrew/): Fill a PDF form in Hebrew for free: type right to left in form fields or on flat pages, handle numbers and dates, sign, save and check the result.
 - [Is an Electronic Signature on a PDF Legal](https://pdf.gold/articles/is-an-electronic-signature-on-a-pdf-legal/): Is an electronic signature on a PDF legal? Usually yes for everyday documents. See the main laws, the exceptions and what makes a signature hold up.
 - [How to Sign Multiple PDF Documents Quickly](https://pdf.gold/articles/how-to-sign-multiple-pdf-documents-quickly/): Sign multiple PDF documents quickly: save your signature once, open the files in tabs, copy it from one to the next and check each. Free and offline.
@@ -68,7 +69,6 @@
 - [How to Delete Pages From a PDF for Free](https://pdf.gold/articles/how-to-delete-pages-from-a-pdf-for-free/): Delete one page or a whole range from a PDF for free on Windows, offline or in your browser. Steps, a page-range table and what to check after saving.
 - [How to Rotate One Page in a PDF](https://pdf.gold/articles/how-to-rotate-one-page-in-a-pdf/): Rotate a single sideways or upside-down page in a PDF without touching the rest. Free steps for Windows, with a browser option and what to check after saving.
 - [How to Edit Text in a Scanned PDF](https://pdf.gold/articles/how-to-edit-text-in-a-scanned-pdf/): Edit text in a scanned PDF for free on Windows: run OCR first, then change the recognised words. Offline steps, limits and checks in Gold PDF.
-- [How to Edit a PDF Resume Quickly](https://pdf.gold/articles/how-to-edit-a-pdf-resume-quickly/): Fix a typo, update a job title or add a new role in a PDF resume for free on Windows, offline, without the original Word file. Step by step in Gold PDF.
 
 ## Localized home pages
 - [English](https://pdf.gold/)
