@@ -29,6 +29,7 @@
 - [Unlock PDF](https://pdf.gold/tools/unlock-pdf/): Remove the open-password from your own PDF so it opens without asking. Free, private, runs in your browser.
 
 ## Guides
+- [How to Edit a Filled PDF Form](https://pdf.gold/articles/how-to-edit-a-filled-pdf-form/): Change answers in a filled PDF form for free. Edit live fields, fix flattened or scanned pages, handle signed files and check the corrected copy.
 - [How to Fill a PDF Form in Another Language](https://pdf.gold/articles/how-to-fill-a-pdf-form-in-another-language/): Fill a PDF form in another language for free: understand each question, type accents or other scripts, get dates and names right, and check the saved copy.
 - [How to Fill a PDF Form in Hebrew](https://pdf.gold/articles/how-to-fill-a-pdf-form-in-hebrew/): Fill a PDF form in Hebrew for free: type right to left in form fields or on flat pages, handle numbers and dates, sign, save and check the result.
 - [Is an Electronic Signature on a PDF Legal](https://pdf.gold/articles/is-an-electronic-signature-on-a-pdf-legal/): Is an electronic signature on a PDF legal? Usually yes for everyday documents. See the main laws, the exceptions and what makes a signature hold up.
@@ -68,7 +69,6 @@
 - [How to Reorder Pages in a PDF](https://pdf.gold/articles/how-to-reorder-pages-in-a-pdf/): Reorder pages in a PDF on Windows by dragging thumbnails, for free and offline. Steps, a planning table, what breaks after a move and a final check.
 - [How to Delete Pages From a PDF for Free](https://pdf.gold/articles/how-to-delete-pages-from-a-pdf-for-free/): Delete one page or a whole range from a PDF for free on Windows, offline or in your browser. Steps, a page-range table and what to check after saving.
 - [How to Rotate One Page in a PDF](https://pdf.gold/articles/how-to-rotate-one-page-in-a-pdf/): Rotate a single sideways or upside-down page in a PDF without touching the rest. Free steps for Windows, with a browser option and what to check after saving.
-- [How to Edit Text in a Scanned PDF](https://pdf.gold/articles/how-to-edit-text-in-a-scanned-pdf/): Edit text in a scanned PDF for free on Windows: run OCR first, then change the recognised words. Offline steps, limits and checks in Gold PDF.
 
 ## Localized home pages
 - [English](https://pdf.gold/)

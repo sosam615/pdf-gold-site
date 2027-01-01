@@ -504,7 +504,7 @@ title: How to OCR a Scanned PDF for Free
 description: Make a scanned PDF readable: run OCR for free on Windows, offline. English and Hebrew built in, more languages on demand. Step by step.
 topic: ocr
 date: 2026-10-18
-modified: 2026-11-30
+modified: 2027-01-01
 faq: What is OCR? || Optical character recognition turns pictures of text into real, searchable text.
 faq: Does Gold PDF OCR work offline? || English and Hebrew work fully offline. Other languages download a small model the first time.
 faq: Why is my OCR inaccurate? || Low resolution, skewed pages and handwriting reduce accuracy; use clear 300 dpi scans.
@@ -594,6 +594,27 @@ A few choices at the scanner make more difference than anything you can do later
 - **Page order:** check the order before recognition, so that you do not have to fix it afterwards.
 
 If you are working from paper that contains private details, remember that OCR makes those details easier to search and copy. Redact them before you share the file, following [how to redact a scanned PDF document](/articles/how-to-redact-a-scanned-pdf-document/). To change words on the recognised page, see [how to edit text in a scanned PDF](/articles/how-to-edit-text-in-a-scanned-pdf/).
+
+## How to check the text layer in five minutes
+A finished progress bar tells you the recognition ran, not that it read everything correctly. A short spot check shows how far you can trust the result, and it is much quicker than proof-reading every line.
+
+1. Pick three pages: the first, one from the middle and the one with the smallest print.
+2. On each, select a full paragraph, copy it and paste it into a plain text editor.
+3. Read the pasted text against the page. Garbled words, missing lines and mixed columns show up far more clearly here than on the scan.
+4. Search with **Ctrl+F** for one number you can see, such as an invoice total or a case reference.
+5. Search for one unusual name, since common words are the easiest to read and prove the least.
+
+| Result of the spot check | What it suggests | Next step |
+|---|---|---|
+| A stray letter here and there | Normal for a decent scan | Correct the items that matter |
+| The same character wrong again and again | Thin or broken print | Check every figure, or rescan at a higher resolution |
+| Lines from two columns run together | The layout confused the reading order | Copy one column at a time and compare |
+| Most words are wrong | Wrong language or a poor image | Fix the cause and run OCR again on the original |
+
+Decide how careful to be by what the text is for. If you only want to find a document again, a few mistakes hardly matter, because you can search for another word. If you plan to quote a clause, copy an account number or paste figures into a spreadsheet, check each of those against the picture. The image is the record of what the paper said; the text layer is only a reading of it.
+
+## Keep the plain scan as well
+Before a long job, save the searchable version under a new name, for example by adding "-searchable" to the file name. You then have the untouched scan to return to if you picked the wrong language or want to try a better setting. It also helps to note which copy you have proof-read. Two files that look the same on screen can differ completely in their hidden text, and the file name is the easiest way to tell them apart months later. If you send the searchable copy to someone else, remember that they can search and copy everything the OCR found, including details you may not have noticed in a faint corner of the page. For pages that came from a phone camera rather than a scanner, [how to OCR a photographed document page](/articles/how-to-ocr-a-photographed-document-page/) covers lighting and framing.
 
 > **Common mistakes**
 > - Expecting perfect results from blurry photos.

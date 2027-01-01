@@ -13,7 +13,11 @@
 - AI providers (bring your own key): Google Gemini, Anthropic Claude, OpenAI, OpenRouter, Groq, Mistral, Cerebras, GitHub Models, Cohere, NVIDIA, Hugging Face, Cloudflare, Alibaba, Z.ai, SiliconFlow.
 - Limits: very complex mixed-direction text deserves a visual check.
 
-## All guides (92)
+## All guides (93)
+### How to Edit a Filled PDF Form
+https://pdf.gold/articles/how-to-edit-a-filled-pdf-form/
+Change answers in a filled PDF form for free. Edit live fields, fix flattened or scanned pages, handle signed files and check the corrected copy.
+
 ### How to Fill a PDF Form in Another Language
 https://pdf.gold/articles/how-to-fill-a-pdf-form-in-another-language/
 Fill a PDF form in another language for free: understand each question, type accents or other scripts, get dates and names right, and check the saved copy.
