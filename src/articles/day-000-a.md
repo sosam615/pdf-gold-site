@@ -506,7 +506,7 @@ title: How to Check if a PDF Redaction Is Secure
 description: Test whether a redacted PDF really hides the text: search, copy, inspect metadata and more. A simple checklist before you share a file.
 topic: redaction
 date: 2026-10-18
-modified: 2026-12-02
+modified: 2027-01-02
 faq: What is the fastest test for a redacted PDF? || Open the saved file, press Ctrl+F and search for a redacted word; then select the area, copy and paste it into a text editor.
 faq: Can metadata reveal redacted names? || Yes. Title, author and comments can contain names, so clear them as part of redaction.
 faq: Should I test the original or the saved copy? || Always test the saved copy you intend to share.
@@ -591,5 +591,35 @@ A clean result tells you that the tests you ran found nothing. It does not prove
 Treat the checks as part of the sending process, not as a one-off. Run the full list again whenever you save a new version, whenever someone else edits the file after you, and before you attach it to an email or upload it. A change made after your last test, even a small typo fix, can reopen a page, so the last version you test must be the exact file you send.
 
 If you handle many files, keep a template of the checklist and your list of words to search for. Reusing the list stops you forgetting a variant, and the habit takes only a few minutes per document.
+
+## How to check a redacted PDF that someone sent you
+Sometimes you are on the receiving end: a colleague, a supplier or an office sends a redacted file and you have to decide whether it can be passed on. You do not have the original, so you cannot search for the hidden words by name. Test the structure instead.
+
+1. **Work on a copy.** Leave the received file as it is, in case you need to show what arrived.
+2. **Try to select across each bar.** Drag from the word before the bar to the word after it, copy, and paste into a text editor. Anything between the two words that you cannot see on the page is a leak.
+3. **Search for patterns.** Look for "@", "+", a currency sign, or words such as "Mr", "Ms", "born" and "account". These often sit next to private details.
+4. **Click the bar itself.** If it can be selected, moved or deleted like a shape, it is only a cover.
+5. **Look at what the bar fails to hide.** A short bar after "Dear" and a matching name in the email subject can give the answer away without any technical fault.
+
+If you find a leak, do not forward the file, and do not paste the exposed text into your reply. Tell the sender which page has the problem and ask for a new copy. They may also need to recall versions sent to other people.
+
+## Where else a redacted PDF can keep the text
+A page can pass the search test while the same detail sits somewhere that page search does not look. Check these places when the document matters.
+
+| Place | How to look | What to do if something is there |
+|---|---|---|
+| Form fields | Click the boxes, including empty-looking ones | Clear the value, or redact the field area |
+| Comments and sticky notes | Open each note and read it | Delete the note and save a new copy |
+| Bookmarks | Read the bookmark list beside the page | Rename or remove entries that hold names |
+| Links | Hover over links near the redacted text | Remove links with a name or email address |
+| Attached files | Look for an attachments panel in your viewer | Remove them, or make a new PDF without them |
+| The file name | Read it aloud | Rename it before sending |
+
+The file name is the one people forget. A perfect redaction inside "Jane-Doe-medical-letter.pdf" has already failed.
+
+## A quick rule for passing or failing a file
+Mixed results tempt people to talk themselves into sending. A simple rule avoids that: one failure on any page fails the whole file. Fix it in the source copy, save under a new name and begin the tests again.
+
+Before you send, answer three questions. Did you test the exact file you are attaching? Did you read every scanned page by eye? Would you be comfortable if the recipient ran the same tests? If any answer is no, the file is not ready. For very sensitive material, ask a second person to run the checklist without telling them where the redactions are. They read what is on the page, while you tend to see what you meant to put there.
 
 Also read [does drawing a black box redact a PDF](/articles/does-drawing-a-black-box-redact-a-pdf/).
